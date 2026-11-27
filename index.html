@@ -131,14 +131,71 @@
     </div>
 
     <!-- Top-right sourcing badge -->
-    <a href="#finder" class="hero-proof-pill">
-      <svg class="proof-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-        <polyline points="9 12 11 14 15 10" />
-      </svg>
-      <span class="proof-text">Premium Auto Parts Sourcing</span>
-    </a>
+
+
+    <!-- Center-right Quick Part Finder Box -->
+    <div class="hero-finder-box">
+      <div class="hf-header">
+        <span class="hf-title">Quick Part Finder</span>
+        <span class="hf-badge">Direct WhatsApp Quote</span>
+      </div>
+
+      <div id="hf-panel-vehicle" class="hf-grid">
+        <div class="hf-field">
+          <select id="h-make" onchange="updateHeroModels()" aria-label="Vehicle Make">
+            <option value="">Select Brand</option>
+            <option>Toyota</option>
+            <option>Nissan</option>
+            <option>Honda</option>
+            <option>Mitsubishi</option>
+            <option>Hyundai</option>
+            <option>Kia</option>
+            <option>Ford</option>
+            <option>BMW</option>
+            <option>Mercedes-Benz</option>
+            <option>Lexus</option>
+            <option>Land Rover</option>
+            <option>Mazda</option>
+            <option>Suzuki</option>
+            <option>Isuzu</option>
+            <option>Jeep</option>
+            <option>Chevrolet</option>
+            <option>Dodge</option>
+            <option>GMC</option>
+            <option>Audi</option>
+            <option>Volkswagen</option>
+            <option>Peugeot</option>
+            <option>Renault</option>
+            <option>Other / Not Listed</option>
+          </select>
+        </div>
+        <div class="hf-field">
+          <select id="h-model" aria-label="Vehicle Model">
+            <option value="">Select Model</option>
+          </select>
+        </div>
+        <div class="hf-field">
+          <select id="h-year" aria-label="Model Year">
+            <option value="">Select Year</option>
+            <script>for (let y = 2024; y >= 1985; y--) document.write(`<option>${y}</option>`);</script>
+          </select>
+        </div>
+        <div class="hf-field">
+          <input type="text" id="h-part" placeholder="Required Part (e.g. Alternator, Engine)" aria-label="Required Part" />
+        </div>
+        <button type="button" class="hf-submit" onclick="heroEnquiry()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <span>Search Part</span>
+        </button>
+      </div>
+
+      <div class="hf-hint">
+        e.g. Toyota Land Cruiser 2021 · Complete Engine, Headlight, Brake Caliper
+      </div>
+    </div>
   </section>
 
   <!-- ===================== WHY NORBX ===================== -->
@@ -216,25 +273,25 @@
 
       <!-- Col 1 — tall, spans both rows -->
       <div class="mosaic-item mosaic-tall">
-        <img src="assets/1a563fc3441579d4d53aad28cb0ff486.jpg" alt="Suspension & Steering" />
+        <img src="assets/mosaic/suspension.jpg" alt="Suspension &amp; Steering" />
         <div class="mosaic-label">Suspension &amp; Steering</div>
       </div>
 
       <!-- Col 2 row 1 -->
       <div class="mosaic-item">
-        <img src="assets/4622bf7167f1cdf18c47638e98b3f996.jpg" alt="Turbocharger" />
+        <img src="assets/mosaic/turbo.jpg" alt="Turbocharger" />
         <div class="mosaic-label">Turbo &amp; Engine Parts</div>
       </div>
 
       <!-- Col 3 row 1 -->
       <div class="mosaic-item">
-        <img src="assets/65e8af711dfb01f1bd255b6ce34ccdce.jpg" alt="Braking System" />
+        <img src="assets/mosaic/braking.jpg" alt="Braking System" />
         <div class="mosaic-label">Braking Systems</div>
       </div>
 
       <!-- Col 2–3 row 2 — wide, spans 2 columns -->
       <div class="mosaic-item mosaic-wide">
-        <img src="assets/0f34d75853e860fdd6cdcb1b1bebf91a.webp" alt="Complete Engine" />
+        <img src="assets/mosaic/engine.jpg?v=2" alt="Complete Engine" />
         <div class="mosaic-label">Complete Engines</div>
       </div>
 
@@ -244,140 +301,22 @@
   <!-- ===================== RESULTS CTA ===================== -->
   <section class="results-cta">
     <div class="results-cta-inner">
-      <h2 class="results-title">Genuine Parts.<br>Global Reach.</h2>
+      <div class="results-eyebrow">UAE · Malaysia · Worldwide</div>
+      <h2 class="results-title">Genuine Parts.<br><span>Global Reach.</span></h2>
       <p class="results-desc">OEM, used and aftermarket components sourced from the UAE and Malaysia — with worldwide
         shipping to your location.</p>
-      <a href="#finder" class="results-btn">Request a Part</a>
-    </div>
-  </section>
-
-  <!-- ===================== PART FINDER ===================== -->
-  <section class="finder-section" id="finder">
-    <div class="container">
-      <div class="finder-inner">
-        <div class="finder-left">
-          <span class="tag">Find Your Part</span>
-          <h2 class="section-title" style="margin-top:14px; margin-bottom:18px;">Tell Us What<br>You Need.</h2>
-          <p class="body-text" style="margin-bottom:36px;">Submit your vehicle make, model and the part you require. Our
-            team will source it from our UAE and Malaysia supplier network and reply via WhatsApp.</p>
-          <div class="finder-features">
-            <div class="finder-feat">
-              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg></div>
-              <div class="feat-text"><strong>No registration required</strong><span>Just fill in the form and send via
-                  WhatsApp</span></div>
-            </div>
-            <div class="finder-feat">
-              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 1.18 2 2 0 012.49 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
-                </svg></div>
-              <div class="feat-text"><strong>Direct WhatsApp communication</strong><span>Speak directly with our
-                  sourcing team</span></div>
-            </div>
-            <div class="finder-feat">
-              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10" />
-                  <line x1="2" y1="12" x2="22" y2="12" />
-                  <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
-                </svg></div>
-              <div class="feat-text"><strong>International sourcing</strong><span>UAE & Malaysia supplier network with
-                  worldwide shipping</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="finder-right">
-          <div class="finder-form-card">
-            <div class="form-card-header">
-              <h3>Part Enquiry Form</h3>
-              <p>Fields marked * are required. Enquiry sent via WhatsApp.</p>
-            </div>
-            <div class="form-grid">
-              <div class="form-field">
-                <label>Vehicle Make *</label>
-                <select id="f-make" onchange="updateModels()">
-                  <option value="">Select Make</option>
-                  <option>Toyota</option>
-                  <option>Nissan</option>
-                  <option>Honda</option>
-                  <option>Mitsubishi</option>
-                  <option>Hyundai</option>
-                  <option>Kia</option>
-                  <option>Ford</option>
-                  <option>BMW</option>
-                  <option>Mercedes-Benz</option>
-                  <option>Lexus</option>
-                  <option>Land Rover</option>
-                  <option>Mazda</option>
-                  <option>Suzuki</option>
-                  <option>Isuzu</option>
-                  <option>Jeep</option>
-                  <option>Chevrolet</option>
-                  <option>Dodge</option>
-                  <option>GMC</option>
-                  <option>Audi</option>
-                  <option>Volkswagen</option>
-                  <option>Peugeot</option>
-                  <option>Renault</option>
-                  <option>Other / Not Listed</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label>Vehicle Model *</label>
-                <select id="f-model">
-                  <option value="">Select Model</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label>Year *</label>
-                <select id="f-year">
-                  <option value="">Select Year</option>
-                  <script>for (let y = 2024; y >= 1985; y--) document.write(`<option>${y}</option>`);</script>
-                </select>
-              </div>
-              <div class="form-field">
-                <label>Variant / Engine</label>
-                <input type="text" id="f-variant" placeholder="e.g. 2.5L 4cyl, V6 AWD" />
-              </div>
-              <div class="form-field form-col-span">
-                <label>Required Part *</label>
-                <input type="text" id="f-part" placeholder="e.g. Complete Engine, Front Bumper, Alternator" />
-              </div>
-              <div class="form-field form-col-span">
-                <label>Part Condition *</label>
-                <div class="condition-row">
-                  <button class="cond-btn" onclick="selectCond(this,'Used')">Used</button>
-                  <button class="cond-btn" onclick="selectCond(this,'OEM')">OEM</button>
-                  <button class="cond-btn" onclick="selectCond(this,'Aftermarket')">Aftermarket</button>
-                  <button class="cond-btn" onclick="selectCond(this,'Any Available')">Any</button>
-                </div>
-                <input type="hidden" id="f-condition" value="" />
-              </div>
-            </div>
-            <div class="form-submit-row">
-              <button class="btn-whatsapp-full" onclick="submitEnquiry()">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path
-                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                  <path
-                    d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
-                </svg>
-                Send Enquiry via WhatsApp
-              </button>
-              <p class="form-disclaimer">By clicking above, you will be redirected to WhatsApp. No data is submitted to
-                NORBX until you send the message.</p>
-            </div>
-          </div>
-        </div>
+      <div class="results-actions">
+        <a href="#finder" class="results-btn">
+          <span>Request a Part</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+        <a href="#categories" class="results-btn-ghost">Browse Categories</a>
       </div>
     </div>
   </section>
-
-
 
   <!-- ===================== CATEGORIES ===================== -->
   <section class="categories-section" id="categories">
@@ -392,56 +331,131 @@
       <div class="cats-grid">
         <div class="cat-card">
           <div class="cat-num">01</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/Engine.jpg" alt="Engines" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 18h6l3-5h12l3 5h4v16h-5l-3 4H16l-3-4H10V18z" />
+              <path d="M18 9h12M24 9v4" />
+              <path d="M6 22v8M6 26h4M42 21v10M38 26h4" />
+              <rect class="anim-piston-1" x="17" y="21" width="5" height="7" rx="1" />
+              <rect class="anim-piston-2" x="26" y="23" width="5" height="7" rx="1" />
+              <line x1="15" y1="33" x2="33" y2="33" />
+            </svg>
+          </div>
           <div class="cat-name">Engines</div>
           <div class="cat-desc">Complete engines, assemblies, long blocks and short blocks for all makes.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">02</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/Transmission Components.jpg" alt="Transmissions" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="anim-gear-cw">
+                <circle cx="19" cy="28" r="7" />
+                <circle cx="19" cy="28" r="2.5" />
+                <path d="M19 18v3M19 35v3M9 28h3M26 28h3M12 21l2.2 2.2M23.8 32.8L26 35M26 21l-2.2 2.2M14.2 32.8L12 35" />
+              </g>
+              <g class="anim-gear-ccw">
+                <circle cx="33" cy="17" r="5" />
+                <circle cx="33" cy="17" r="1.8" />
+                <path d="M33 9.5v2.5M33 22v2.5M25.5 17H28M38 17h2.5M27.7 11.7l1.8 1.8M36.5 20.5l1.8 1.8M38.3 11.7l-1.8 1.8M29.5 20.5l-1.8 1.8" />
+              </g>
+            </svg>
+          </div>
           <div class="cat-name">Transmissions</div>
           <div class="cat-desc">Automatic, manual and CVT gearboxes, transfer cases and differentials.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">03</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/02_brake_disc_and_caliper.png" alt="Braking Systems" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="anim-rotor">
+                <circle cx="23" cy="24" r="14" />
+                <circle cx="23" cy="24" r="5.5" />
+                <circle cx="23" cy="24" r="1.5" />
+                <path d="M23 13v2M23 33v2M12 24h2M32 24h2M15.2 16.2l1.4 1.4M29.4 30.4l1.4 1.4M30.8 16.2l-1.4 1.4M16.6 30.4l-1.4 1.4" />
+              </g>
+              <path d="M32 10c5.5 2.5 9 8 9 14s-3.5 11.5-9 14l-3.5-4.5c3.5-2 5.5-5.5 5.5-9.5s-2-7.5-5.5-9.5L32 10z" />
+            </svg>
+          </div>
           <div class="cat-name">Braking Systems</div>
           <div class="cat-desc">Brake discs, pads, calipers, brake boosters and ABS modules.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">04</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/AC.jpg" alt="AC &amp; Cooling" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="24" cy="24" r="16" />
+              <g class="anim-fan">
+                <circle cx="24" cy="24" r="3" />
+                <path d="M24 21c-2-5 1-10 5-10 2.5 0 2 5-2 8" />
+                <path d="M27 24c5-2 10 1 10 5 0 2.5-5 2-8-2" />
+                <path d="M24 27c2 5-1 10-5 10-2.5 0-2-5 2-8" />
+                <path d="M21 24c-5 2-10-1-10-5 0-2.5 5-2 8 2" />
+              </g>
+            </svg>
+          </div>
           <div class="cat-name">AC &amp; Cooling</div>
           <div class="cat-desc">Compressors, condensers, radiators, cooling fans and water pumps.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">05</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/Lighting.jpg" alt="Lighting" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 12c-8 0-14 5.4-14 12s6 12 14 12h3V12h-3z" />
+              <circle cx="19" cy="24" r="4.5" />
+              <g class="anim-beam">
+                <line x1="31" y1="16" x2="40" y2="14" />
+                <line x1="31" y1="21" x2="41" y2="21" />
+                <line x1="31" y1="27" x2="41" y2="27" />
+                <line x1="31" y1="32" x2="40" y2="34" />
+              </g>
+            </svg>
+          </div>
           <div class="cat-name">Lighting</div>
           <div class="cat-desc">Headlights, taillights, indicators, fog lights and interior lighting.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">06</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/04_coilover_struts.png" alt="Suspension &amp; Steering" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 8h12M24 8v6M24 34v6M19 40h10" />
+              <g class="anim-spring">
+                <path d="M17 14h14l-14 4.5h14l-14 4.5h14l-14 4.5h14l-7 3" />
+              </g>
+              <circle cx="24" cy="40" r="2" />
+            </svg>
+          </div>
           <div class="cat-name">Suspension &amp; Steering</div>
           <div class="cat-desc">Control arms, struts, steering racks, tie rods and wheel bearings.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">07</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/Body Parts Catalog.jpg" alt="Body Parts" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path class="anim-body" d="M6 28h3l4-8 10-3h9l6 6 4 2v5h-4M14 30h20M6 28v2h4" />
+              <circle cx="12.5" cy="31" r="3.5" />
+              <circle cx="35.5" cy="31" r="3.5" />
+              <path d="M18 20l4-2h8l4 4H17z" />
+            </svg>
+          </div>
           <div class="cat-name">Body Parts</div>
           <div class="cat-desc">Bumpers, bonnets, doors, wings, mirrors, tailgates and panels.</div>
           <div class="cat-arrow">→</div>
         </div>
         <div class="cat-card">
           <div class="cat-num">08</div>
-          <div class="cat-icon cat-icon-img"><img src="assets/carParts/05_alternator.png" alt="Electrical" /></div>
+          <div class="cat-icon cat-icon-line">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="13" y="13" width="22" height="22" rx="3" />
+              <path d="M18 8v5M24 8v5M30 8v5M18 35v5M24 35v5M30 35v5M8 18h5M8 24h5M8 30h5M35 18h5M35 24h5M35 30h5" />
+              <path class="anim-spark" d="M25 17l-5 7h4l-1 7 5-7h-4l1-7z" />
+            </svg>
+          </div>
           <div class="cat-name">Electrical</div>
           <div class="cat-desc">ECUs, alternators, starters, sensors, fuse boxes and wiring harnesses.</div>
           <div class="cat-arrow">→</div>
@@ -583,50 +597,47 @@
     </div>
   </section>
 
-  <!-- ===================== ENGINEERING SHOWCASE (SWAPPED WITH GLOBAL REACH) ===================== -->
-  <section class="vst-showcase-section" style="padding: 72px 0 24px; border-top: 1px solid var(--silver);">
+  <!-- ===================== ENGINEERING SHOWCASE ===================== -->
+  <section class="vst-showcase-section" hidden style="display: none;">
     <div class="vst-container">
       <div class="vst-row vst-row-engineering">
         <div class="vst-text-col">
-          <h2 class="vst-heading">ENGINEERING<br>OHNE KOMPROMISSE.</h2>
-          <p class="vst-desc">Jede Komponente. Jede Verbindung.<br>Für maximale Präzision, Steifigkeit und Kontrolle.
+          <h2 class="vst-heading">PRECISION<br>WITHOUT COMPROMISE.</h2>
+          <p class="vst-desc">Every component. Every assembly.<br>Sourced for exact OEM fit, durability and road-ready performance.
           </p>
-          <a href="#finder" class="vst-link">MEHR ZUR TECHNIK <span class="vst-arrow">&rarr;</span></a>
+          <a href="#finder" class="vst-link">REQUEST A PART <span class="vst-arrow">&rarr;</span></a>
         </div>
         <div class="vst-visual-col vst-chassis-wrap">
-          <img src="assets/img13.webp" alt="Engineering chassis and suspension technology" class="vst-chassis-img"
+          <img src="assets/img13.webp" alt="Chassis and suspension components" class="vst-chassis-img"
             loading="lazy" />
-
-          <!-- Callout 1: Carbon Bracing -->
+          <!-- Callout 1: Chassis & Drivetrain -->
           <div class="vst-callout vst-callout-top">
             <div class="vst-callout-text">
-              <span class="vst-callout-title">CFK-VERSTREBUNGEN</span>
-              <span class="vst-callout-sub">Maximale Torsionssteifigkeit</span>
+              <span class="vst-callout-title">CHASSIS &amp; DRIVETRAIN</span>
+              <span class="vst-callout-sub">Verified OEM structural integrity</span>
             </div>
             <div class="vst-leader-line line-down">
               <span class="vst-dot"></span>
             </div>
           </div>
-
           <!-- Callout 2: Adaptive Suspension -->
           <div class="vst-callout vst-callout-bottom-left">
             <div class="vst-leader-line line-up">
               <span class="vst-dot"></span>
             </div>
             <div class="vst-callout-text">
-              <span class="vst-callout-title">ADAPTIVES FAHRWERK</span>
-              <span class="vst-callout-sub">Elektronisch geregelte Dämpfung</span>
+              <span class="vst-callout-title">ADAPTIVE SUSPENSION</span>
+              <span class="vst-callout-sub">Complete struts, arms &amp; modules</span>
             </div>
           </div>
-
-          <!-- Callout 3: Performance Brake System -->
+          <!-- Callout 3: Performance Braking -->
           <div class="vst-callout vst-callout-bottom-right">
             <div class="vst-leader-line line-up">
               <span class="vst-dot"></span>
             </div>
             <div class="vst-callout-text">
-              <span class="vst-callout-title">PERFORMANCE-BREMSSYSTEM</span>
-              <span class="vst-callout-sub">Optimale Verzögerung, jederzeit</span>
+              <span class="vst-callout-title">PERFORMANCE BRAKING</span>
+              <span class="vst-callout-sub">Rotors, calipers &amp; ABS units</span>
             </div>
           </div>
         </div>
@@ -868,72 +879,127 @@
     </div>
   </section>
 
-  <!-- ===================== CONTACT ===================== -->
-  <section class="contact-cta" id="contact">
-    <div class="contact-shell">
-      <div class="contact-inner">
-        <div class="contact-left-info">
-          <span class="tag">Contact Us</span>
-          <h2>Get in Touch<br>with NORBX.</h2>
-          <p>Have a specific enquiry, want to discuss a bulk order or need help finding a part? Reach out and our team
-            will respond promptly.</p>
-          <div class="contact-channels">
-            <a href="https://wa.me/971000000000" target="_blank" class="contact-ch">
-              <span class="contact-ch-icon">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                  <path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
-                </svg>
-              </span>
-              <span class="contact-ch-text"><strong>WhatsApp</strong><span>+971 00 000 0000</span></span>
-            </a>
-            <a href="mailto:info@norbxautoparts.com" class="contact-ch">
-              <span class="contact-ch-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-              </span>
-              <span class="contact-ch-text"><strong>Email</strong><span>info@norbxautoparts.com</span></span>
-            </a>
-            <div class="contact-ch">
-              <span class="contact-ch-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ===================== PART FINDER / CONTACT ===================== -->
+  <span id="contact"></span>
+  <section class="finder-section" id="finder">
+    <div class="container">
+      <div class="finder-inner">
+        <div class="finder-left">
+          <span class="tag">Find Your Part</span>
+          <h2 class="section-title" style="margin-top:14px; margin-bottom:18px;">Tell Us What<br>You Need.</h2>
+          <p class="body-text" style="margin-bottom:36px;">Submit your vehicle make, model and the part you require. Our
+            team will source it from our UAE and Malaysia supplier network and reply via WhatsApp.</p>
+          <div class="finder-features">
+            <div class="finder-feat">
+              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg></div>
+              <div class="feat-text"><strong>No registration required</strong><span>Just fill in the form and send via
+                  WhatsApp</span></div>
+            </div>
+            <div class="finder-feat">
+              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 1.18 2 2 0 012.49 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                </svg></div>
+              <div class="feat-text"><strong>Direct WhatsApp communication</strong><span>Speak directly with our
+                  sourcing team</span></div>
+            </div>
+            <div class="finder-feat">
+              <div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="10" />
                   <line x1="2" y1="12" x2="22" y2="12" />
                   <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
-                </svg>
-              </span>
-              <span class="contact-ch-text"><strong>Website</strong><span>norbxautoparts.com</span></span>
+                </svg></div>
+              <div class="feat-text"><strong>International sourcing</strong><span>UAE & Malaysia supplier network with
+                  worldwide shipping</span></div>
             </div>
           </div>
         </div>
-        <div class="contact-form-wrap">
-          <h3>Send a General Enquiry</h3>
-          <div class="cform">
-            <div class="cform-row">
-              <input type="text" id="c-name" placeholder="Your Name *" />
-              <input type="text" id="c-company" placeholder="Company (Optional)" />
+        <div class="finder-right">
+          <div class="finder-form-card">
+            <div class="form-card-header">
+              <h3>Part Enquiry Form</h3>
+              <p>Fields marked * are required. Enquiry sent via WhatsApp.</p>
             </div>
-            <input type="email" id="c-email" placeholder="Email Address *" />
-            <select id="c-type">
-              <option value="">Enquiry Type</option>
-              <option>General Part Enquiry</option>
-              <option>Bulk / B2B Order</option>
-              <option>Shipping Information</option>
-              <option>eBay Store Question</option>
-              <option>Other</option>
-            </select>
-            <textarea id="c-message" placeholder="Your message or enquiry details..." rows="4"></textarea>
-            <button class="btn-submit-wa" onclick="submitContact()">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                <path
-                  d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
-              </svg>
-              Send via WhatsApp
-            </button>
+            <div class="form-grid">
+              <div class="form-field">
+                <label>Vehicle Make *</label>
+                <select id="f-make" onchange="updateModels()">
+                  <option value="">Select Make</option>
+                  <option>Toyota</option>
+                  <option>Nissan</option>
+                  <option>Honda</option>
+                  <option>Mitsubishi</option>
+                  <option>Hyundai</option>
+                  <option>Kia</option>
+                  <option>Ford</option>
+                  <option>BMW</option>
+                  <option>Mercedes-Benz</option>
+                  <option>Lexus</option>
+                  <option>Land Rover</option>
+                  <option>Mazda</option>
+                  <option>Suzuki</option>
+                  <option>Isuzu</option>
+                  <option>Jeep</option>
+                  <option>Chevrolet</option>
+                  <option>Dodge</option>
+                  <option>GMC</option>
+                  <option>Audi</option>
+                  <option>Volkswagen</option>
+                  <option>Peugeot</option>
+                  <option>Renault</option>
+                  <option>Other / Not Listed</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Vehicle Model *</label>
+                <select id="f-model">
+                  <option value="">Select Model</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Year *</label>
+                <select id="f-year">
+                  <option value="">Select Year</option>
+                  <script>for (let y = 2024; y >= 1985; y--) document.write(`<option>${y}</option>`);</script>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Variant / Engine</label>
+                <input type="text" id="f-variant" placeholder="e.g. 2.5L 4cyl, V6 AWD" />
+              </div>
+              <div class="form-field form-col-span">
+                <label>Required Part *</label>
+                <input type="text" id="f-part" placeholder="e.g. Complete Engine, Front Bumper, Alternator" />
+              </div>
+              <div class="form-field form-col-span">
+                <label>Part Condition *</label>
+                <div class="condition-row">
+                  <button class="cond-btn" onclick="selectCond(this,'Used')">Used</button>
+                  <button class="cond-btn" onclick="selectCond(this,'OEM')">OEM</button>
+                  <button class="cond-btn" onclick="selectCond(this,'Aftermarket')">Aftermarket</button>
+                  <button class="cond-btn" onclick="selectCond(this,'Any Available')">Any</button>
+                </div>
+                <input type="hidden" id="f-condition" value="" />
+              </div>
+            </div>
+            <div class="form-submit-row">
+              <button class="btn-whatsapp-full" onclick="submitEnquiry()">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                  <path
+                    d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
+                </svg>
+                Send Enquiry via WhatsApp
+              </button>
+              <p class="form-disclaimer">By clicking above, you will be redirected to WhatsApp. No data is submitted to
+                NORBX until you send the message.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -942,35 +1008,35 @@
 
   <!-- ===================== ENGINEERING & PERFORMANCE SHOWCASE ===================== -->
   <section class="vst-showcase-section" id="engineering-showcase" style="padding-top: 0;">
-    <div class="vst-container">
+    <div class="vst-container" hidden style="display: none;">
 
-      <!-- Row 2: Technologie, Die Intuition Wird -->
+      <!-- Row 2: Sourcing Made Effortless -->
       <div class="vst-row vst-row-tech">
         <div class="vst-text-col">
-          <h2 class="vst-heading">TECHNOLOGIE,<br>DIE INTUITION WIRD.</h2>
-          <p class="vst-desc">Fahrerzentriertes Cockpit. Hochwertige Materialien.<br>Intelligente Systeme, die Sie
-            unterstützen –<br>ohne abzulenken.</p>
-          <a href="#finder" class="vst-link">MEHR ERFAHREN <span class="vst-arrow">&rarr;</span></a>
+          <h2 class="vst-heading">SOURCING,<br>MADE EFFORTLESS.</h2>
+          <p class="vst-desc">Direct supplier stock across UAE &amp; Malaysia.<br>Fast part identification and
+            transparent quotes —<br>without unnecessary delays.</p>
+          <a href="#finder" class="vst-link">FIND YOUR PART <span class="vst-arrow">&rarr;</span></a>
         </div>
         <div class="vst-visual-col vst-cockpit-wrap">
-          <img src="assets/img12.webp" alt="Driver-centric high-tech cockpit" class="vst-cockpit-img" loading="lazy" />
+          <img src="assets/img12.webp" alt="Modern automotive interior and electronics" class="vst-cockpit-img" loading="lazy" />
         </div>
       </div>
 
     </div>
 
-    <!-- Row 3: Fahrerlebnis, Das Bleibt (Full-Bleed Banner - No Left/Right Border or Margin) -->
+    <!-- ===================== BUILT TO KEEP YOU MOVING BANNER ===================== -->
     <div class="vst-banner-fullwidth">
       <div class="vst-banner-card">
-        <img src="assets/img11.webp" alt="Driving experience on scenic mountain road" class="vst-banner-bg"
+        <img src="assets/img11.webp" alt="Automotive performance on open road" class="vst-banner-bg"
           loading="lazy" />
         <div class="vst-banner-overlay"></div>
         <div class="vst-container">
           <div class="vst-banner-content">
-            <h2 class="vst-banner-title">FAHRERLEBNIS, DAS BLEIBT.</h2>
-            <p class="vst-banner-desc">Ausgewogene Agilität. Kraftvolle Performance.<br>Gebaut für Straßen, geschaffen
-              für Emotionen.</p>
-            <a href="#contact" class="vst-banner-btn">MEHR ERLEBEN</a>
+            <h2 class="vst-banner-title">BUILT TO KEEP YOU MOVING.</h2>
+            <p class="vst-banner-desc">Genuine OEM, inspected used OE &amp; quality aftermarket.<br>Sourced globally,
+              delivered straight to your workshop or door.</p>
+            <a href="#contact" class="vst-banner-btn">GET IN TOUCH</a>
           </div>
         </div>
       </div>
@@ -978,7 +1044,7 @@
 
     <div class="vst-container">
 
-      <!-- Row 4: 4-Column Warranty / Service Strip -->
+      <!-- Row 4: 4-Column Service Strip -->
       <div class="vst-row vst-strip-row">
         <div class="vst-strip-grid">
 
@@ -991,9 +1057,9 @@
                 <polyline points="9 12 11 14 15 10" />
               </svg>
             </div>
-            <h3 class="vst-strip-title">5 JAHRE GARANTIE</h3>
-            <p class="vst-strip-desc">Umfassender Schutz für Ihr Fahrzeug.</p>
-            <a href="#contact" class="vst-strip-link">MEHR ERFAHREN <span class="vst-arrow">&rarr;</span></a>
+            <h3 class="vst-strip-title">VERIFIED QUALITY</h3>
+            <p class="vst-strip-desc">Every supplier and part inspected before dispatch.</p>
+            <a href="#contact" class="vst-strip-link">LEARN MORE <span class="vst-arrow">&rarr;</span></a>
           </div>
 
           <!-- Col 2 -->
@@ -1005,9 +1071,9 @@
                   d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
               </svg>
             </div>
-            <h3 class="vst-strip-title">WARTUNG &amp; SERVICE</h3>
-            <p class="vst-strip-desc">Zertifizierte Betreuung durch Spezialisten.</p>
-            <a href="#contact" class="vst-strip-link">MEHR ERFAHREN <span class="vst-arrow">&rarr;</span></a>
+            <h3 class="vst-strip-title">DIRECT SOURCING</h3>
+            <p class="vst-strip-desc">Sourced straight from UAE &amp; Malaysia stock hubs.</p>
+            <a href="#contact" class="vst-strip-link">LEARN MORE <span class="vst-arrow">&rarr;</span></a>
           </div>
 
           <!-- Col 3 -->
@@ -1020,9 +1086,9 @@
                   d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
               </svg>
             </div>
-            <h3 class="vst-strip-title">VORSTEINER ASSISTANCE</h3>
-            <p class="vst-strip-desc">24/7 Unterstützung – in ganz Europa.</p>
-            <a href="#contact" class="vst-strip-link">MEHR ERFAHREN <span class="vst-arrow">&rarr;</span></a>
+            <h3 class="vst-strip-title">NORBX ASSISTANCE</h3>
+            <p class="vst-strip-desc">24/7 direct WhatsApp support — worldwide.</p>
+            <a href="#contact" class="vst-strip-link">LEARN MORE <span class="vst-arrow">&rarr;</span></a>
           </div>
 
           <!-- Col 4 -->
@@ -1037,9 +1103,9 @@
                 <line x1="16.5" y1="9" x2="12" y2="22" />
               </svg>
             </div>
-            <h3 class="vst-strip-title">ORIGINAL TEILE</h3>
-            <p class="vst-strip-desc">Entwickelt für Performance. Gemacht für Langlebigkeit.</p>
-            <a href="#contact" class="vst-strip-link">MEHR ERFAHREN <span class="vst-arrow">&rarr;</span></a>
+            <h3 class="vst-strip-title">GENUINE OEM PARTS</h3>
+            <p class="vst-strip-desc">Engineered for exact fit. Built to last.</p>
+            <a href="#contact" class="vst-strip-link">LEARN MORE <span class="vst-arrow">&rarr;</span></a>
           </div>
 
         </div>
@@ -1332,10 +1398,18 @@
       const make = document.getElementById('h-make').value;
       const model = document.getElementById('h-model').value;
       const year = document.getElementById('h-year').value;
-      const condition = document.getElementById('h-condition').value;
-      const part = document.getElementById('h-part').value;
-      if (!make || !part) { alert('Please select a vehicle make and enter the required part.'); return; }
-      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────\nVehicle Make: ${make}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}\nRequired Part: ${part}${condition ? '\nCondition: ' + condition : ''}\n─────────────────────────\nPlease share availability and quotation.`;
+      const part = document.getElementById('h-part').value.trim();
+      if (make && !part) {
+        document.getElementById('f-make').value = make;
+        updateModels();
+        if (model) document.getElementById('f-model').value = model;
+        if (year) document.getElementById('f-year').value = year;
+        document.getElementById('finder').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => document.getElementById('f-part').focus(), 450);
+        return;
+      }
+      if (!make && !part) { alert('Please select a vehicle brand or enter a part name.'); return; }
+      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────${make ? '\nVehicle Make: ' + make : ''}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}\nRequired Part: ${part}\n─────────────────────────\nPlease share availability and quotation.`;
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
