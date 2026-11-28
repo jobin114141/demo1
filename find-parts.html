@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Find Parts with NORBX Auto Parts – Submit your vehicle make, model, year and required part for fast WhatsApp sourcing from UAE & Malaysia." />
+  <title>Find Parts – NORBX Auto Parts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== ANNOUNCEMENT BAR ===================== -->
+  <div class="announce-bar">
+    <p class="announce-item">Worldwide Shipping Available</p>
+    <span class="announce-sep"></span>
+    <p class="announce-item">Sourcing from <strong>UAE</strong> &amp; <strong>Malaysia</strong></p>
+    <span class="announce-sep"></span>
+    <p class="announce-item">Used · OEM · Aftermarket — <a href="#part-enquiry-form" class="announce-highlight">WhatsApp
+        Enquiry 24/7</a></p>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" fill="#E8372B" opacity="0.9" />
+            <path d="M12 2V22M3 7L21 17M21 7L3 17" stroke="white" stroke-width="1" opacity="0.4" />
+          </svg>
+        </div>
+        <div class="logo-wordmark">
+          <span class="name">NOR<span>BX</span></span>
+          <span class="sub">Auto Parts</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="find-parts.html" class="nav-active">Find Your Part</a></li>
+        <li><a href="our-network.html">Our Network</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#" class="nav-ebay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+          eBay Store
+        </a>
+        <a href="#part-enquiry-form" class="nav-cta">Request a Part</a>
+        <button class="nav-toggle" aria-label="Toggle Menu"
+          onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile-drawer" id="mobile-nav">
+    <a href="find-parts.html" onclick="this.parentElement.classList.remove('open')">Find Your Part</a>
+    <a href="our-network.html" onclick="this.parentElement.classList.remove('open')">Our Network</a>
+    <a href="about.html" onclick="this.parentElement.classList.remove('open')">About Us</a>
+    <a href="contact.html" onclick="this.parentElement.classList.remove('open')">Contact</a>
+    <div class="nav-mobile-actions">
+      <a href="#" class="nav-ebay">eBay Store</a>
+      <a href="#part-enquiry-form" class="nav-cta"
+        onclick="document.getElementById('mobile-nav').classList.remove('open')">Request a Part</a>
+    </div>
+  </div>
+
+  <!-- ===================== 1. FULL-SCREEN HERO + FLOATING BAR ===================== -->
+  <section class="fp-hero">
+    <img src="assets/Automotive Parts Studio Showcase.webp" alt="NORBX Find Parts" class="fp-hero-bg" />
+    <div class="fp-hero-overlay"></div>
+
+    <div class="container fp-hero-inner">
+      <div class="fp-hero-center">
+        <span class="fp-hero-pill">Direct Vehicle &amp; Part Sourcing</span>
+        <h1 class="fp-hero-title">Find Genuine Parts<br><span>For Any Vehicle.</span></h1>
+        <p class="fp-hero-sub">Select your vehicle make, model, and year below — our UAE &amp; Malaysia sourcing desks
+          locate Used OE, OEM New, and Aftermarket components fast via WhatsApp.</p>
+      </div>
+
+      <!-- Floating Bottom Horizontal Quick-Start Bar -->
+      <div class="fp-float-bar">
+        <div class="fp-bar-tabs">
+          <span class="fp-bar-tab active">Quick Vehicle Jump</span>
+          <span class="fp-bar-note">Pre-fills the enquiry form below</span>
+        </div>
+        <div class="fp-bar-grid">
+          <select id="fp-quick-make" onchange="syncQuickToMainMake(this.value)" aria-label="Quick Select Make">
+            <option value="">Select Brand</option>
+          </select>
+          <select id="fp-quick-model" onchange="syncQuickToMainModel(this.value)" aria-label="Quick Select Model">
+            <option value="">Select Model</option>
+          </select>
+          <select id="fp-quick-year" onchange="syncQuickToMainYear(this.value)" aria-label="Quick Select Year">
+            <option value="">Select Year</option>
+            <script>for (let y = 2025; y >= 1985; y--) document.write(`<option value="${y}">${y}</option>`);</script>
+          </select>
+          <input type="text" id="fp-quick-part" placeholder="Part name (e.g. Alternator, Engine)"
+            oninput="document.getElementById('fp-part').value = this.value" aria-label="Quick Part Name" />
+          <a href="#part-enquiry-form" class="fp-bar-btn" onclick="focusMainForm()">Continue &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. INTRO STATEMENT + QUICK BRAND PICKER ===================== -->
+  <section class="fp-intro-band">
+    <div class="container">
+      <span class="ab-pill-tag">Part Finder</span>
+      <p class="fp-intro-text">We connect directly with verified suppliers across the <strong>UAE</strong> and
+        <strong>Malaysia</strong> — matching your vehicle details to genuine donor OE, factory-boxed OEM, and
+        OE-compatible aftermarket parts with worldwide dispatch.</p>
+      <div class="fp-brand-strip">
+        <span class="fp-brand-label">Quick Select Brand:</span>
+        <div class="fp-brand-pills">
+          <button type="button" onclick="pickBrand('Toyota')">Toyota</button>
+          <button type="button" onclick="pickBrand('Nissan')">Nissan</button>
+          <button type="button" onclick="pickBrand('Lexus')">Lexus</button>
+          <button type="button" onclick="pickBrand('Land Rover')">Land Rover</button>
+          <button type="button" onclick="pickBrand('Mercedes-Benz')">Mercedes-Benz</button>
+          <button type="button" onclick="pickBrand('BMW')">BMW</button>
+          <button type="button" onclick="pickBrand('Honda')">Honda</button>
+          <button type="button" onclick="pickBrand('Mitsubishi')">Mitsubishi</button>
+          <button type="button" onclick="pickBrand('Hyundai')">Hyundai</button>
+          <button type="button" onclick="pickBrand('Kia')">Kia</button>
+          <button type="button" onclick="pickBrand('Ford')">Ford</button>
+          <button type="button" onclick="pickBrand('Audi')">Audi</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. HOW IT WORKS + DEPENDENT ENQUIRY FORM ===================== -->
+  <section class="fp-workspace" id="part-enquiry-form">
+    <div class="container">
+      <div class="fp-ws-grid">
+
+        <!-- Left: How It Works Steps + Trust -->
+        <div class="fp-ws-left">
+          <span class="tag">How It Works</span>
+          <h2 class="section-title" style="margin-top:14px; margin-bottom:24px;">Simple 3-Step<br>Part Request.</h2>
+
+          <div class="fp-steps">
+            <div class="fp-step">
+              <span class="fp-step-num">01</span>
+              <div>
+                <strong>Select Make, Model &amp; Condition</strong>
+                <p>Use the searchable make dropdown and dependent model selector — or enter manually if unlisted.</p>
+              </div>
+            </div>
+            <div class="fp-step">
+              <span class="fp-step-num">02</span>
+              <div>
+                <strong>Submit Directly via WhatsApp</strong>
+                <p>Clicking Submit Enquiry validates your inputs and opens WhatsApp with a cleanly formatted message.</p>
+              </div>
+            </div>
+            <div class="fp-step">
+              <span class="fp-step-num">03</span>
+              <div>
+                <strong>Receive Photos &amp; Landed Quote</strong>
+                <p>Our sourcing team verifies stock across UAE &amp; Malaysia and replies with pricing and shipping
+                  options.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fp-trust-mini">
+            <div><strong>4</strong><span>Condition Options</span></div>
+            <div><strong>24/7</strong><span>WhatsApp Desk</span></div>
+            <div><strong>120+</strong><span>Countries Shipped</span></div>
+          </div>
+        </div>
+
+        <!-- Right: Full Required Dependent Form Card -->
+        <div class="finder-form-card">
+          <div class="form-card-header">
+            <h3>Vehicle &amp; Part Enquiry Form</h3>
+            <p>Fields marked * are required. Submitting opens WhatsApp so you can send your enquiry.</p>
+          </div>
+
+          <form id="fp-form" novalidate onsubmit="event.preventDefault(); submitPartEnquiry();">
+            <div class="form-grid">
+
+              <!-- Vehicle Make (Searchable Dropdown) -->
+              <div class="form-field" id="wrap-make">
+                <label for="fp-make-search">Vehicle Make *</label>
+                <div class="searchable-select" id="fp-make-combobox">
+                  <input type="text" id="fp-make-search" placeholder="Search or select make..." autocomplete="off"
+                    aria-label="Vehicle Make" />
+                  <input type="hidden" id="fp-make" value="" />
+                  <span class="ss-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </span>
+                  <ul class="ss-dropdown" id="fp-make-list" role="listbox"></ul>
+                </div>
+                <span class="field-error" id="err-make"></span>
+              </div>
+
+              <!-- Vehicle Model (Dependent Dropdown) -->
+              <div class="form-field" id="wrap-model">
+                <label for="fp-model">Vehicle Model *</label>
+                <select id="fp-model" onchange="handleModelChange()">
+                  <option value="">Select Make First</option>
+                </select>
+                <span class="field-error" id="err-model"></span>
+              </div>
+
+              <!-- Manual Make Entry (shown when Make = Other / Not Listed) -->
+              <div class="form-field form-col-span" id="wrap-manual-make" style="display: none;">
+                <label for="fp-manual-make">Enter Vehicle Make *</label>
+                <input type="text" id="fp-manual-make" placeholder="e.g. Porsche, Subaru, Volvo" />
+                <span class="field-error" id="err-manual-make"></span>
+              </div>
+
+              <!-- Manual Model Entry (shown when Make or Model = Other / Not Listed) -->
+              <div class="form-field form-col-span" id="wrap-manual-model" style="display: none;">
+                <label for="fp-manual-model">Enter Vehicle Model *</label>
+                <input type="text" id="fp-manual-model" placeholder="e.g. Cayenne, Forester, XC90" />
+                <span class="field-error" id="err-manual-model"></span>
+              </div>
+
+              <!-- Year -->
+              <div class="form-field" id="wrap-year">
+                <label for="fp-year">Year *</label>
+                <select id="fp-year">
+                  <option value="">Select Year</option>
+                  <script>for (let y = 2025; y >= 1985; y--) document.write(`<option value="${y}">${y}</option>`);</script>
+                </select>
+                <span class="field-error" id="err-year"></span>
+              </div>
+
+              <!-- Variant / Engine (Optional) -->
+              <div class="form-field">
+                <label for="fp-variant">Variant / Engine <span class="opt-label">(Optional)</span></label>
+                <input type="text" id="fp-variant" placeholder="e.g. 4.0L V6, 2.5L AWD" />
+              </div>
+
+              <!-- Required Part (Textarea, Required) -->
+              <div class="form-field form-col-span" id="wrap-part">
+                <label for="fp-part">Required Part *</label>
+                <textarea id="fp-part" class="cp-textarea" rows="2"
+                  placeholder="e.g. Complete Engine, Front Bumper, Alternator, Headlight Assembly"></textarea>
+                <span class="field-error" id="err-part"></span>
+              </div>
+
+              <!-- Part Condition (Selection, Required) -->
+              <div class="form-field form-col-span" id="wrap-condition">
+                <label>Part Condition *</label>
+                <div class="condition-row">
+                  <button type="button" class="cond-btn" onclick="selectPartCondition(this, 'Used')">Used</button>
+                  <button type="button" class="cond-btn" onclick="selectPartCondition(this, 'OEM')">OEM</button>
+                  <button type="button" class="cond-btn"
+                    onclick="selectPartCondition(this, 'Aftermarket')">Aftermarket</button>
+                  <button type="button" class="cond-btn" onclick="selectPartCondition(this, 'Any available')">Any
+                    available</button>
+                </div>
+                <input type="hidden" id="fp-condition" value="" />
+                <span class="field-error" id="err-condition"></span>
+              </div>
+
+              <!-- VIN (Textarea, Optional) -->
+              <div class="form-field form-col-span">
+                <label for="fp-vin">VIN / Chassis Number <span class="opt-label">(Optional)</span></label>
+                <textarea id="fp-vin" class="cp-textarea" rows="2"
+                  placeholder="Enter 17-character VIN or chassis code for exact OEM part matching"></textarea>
+              </div>
+
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-whatsapp-full">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                  <path
+                    d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
+                </svg>
+                Submit Enquiry
+              </button>
+              <p class="form-disclaimer">Clicking Submit Enquiry opens WhatsApp with your formatted message
+                pre-populated. Your enquiry has not been received by NORBX until you send the message in WhatsApp.</p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. MOST REQUESTED ASSEMBLIES (SHOP-STYLE CARDS) ===================== -->
+  <section class="fp-catalog-section">
+    <div class="container">
+      <div class="fp-cat-head">
+        <div>
+          <span class="tag">Popular Requests</span>
+          <h2 class="section-title" style="margin-top:14px;">Most Requested Assemblies.</h2>
+        </div>
+        <p class="fp-cat-sub">Click any item below to pre-fill the Required Part field above.</p>
+      </div>
+
+      <div class="fp-cat-grid">
+        <div class="fp-item-card">
+          <div class="fp-item-img"><img src="assets/mosaic/engine.jpg" alt="Complete Engine Assembly" /></div>
+          <span class="fp-item-grade">Used OE · OEM</span>
+          <h4>Complete Engines &amp; Long Blocks</h4>
+          <p>Tested petrol &amp; diesel assemblies from UAE &amp; Malaysia donor vehicles.</p>
+          <button type="button" class="fp-item-btn" onclick="prefillPart('Complete Engine Assembly')">Request This Part
+            &rarr;</button>
+        </div>
+
+        <div class="fp-item-card">
+          <div class="fp-item-img"><img src="assets/mosaic/turbo.jpg" alt="Turbocharger & Transmission" /></div>
+          <span class="fp-item-grade">Used OE · Aftermarket</span>
+          <h4>Turbos &amp; Transmissions</h4>
+          <p>Automatic, CVT, and dual-clutch gearboxes plus twin-scroll turbo units.</p>
+          <button type="button" class="fp-item-btn" onclick="prefillPart('Turbocharger / Transmission')">Request This
+            Part &rarr;</button>
+        </div>
+
+        <div class="fp-item-card">
+          <div class="fp-item-img"><img src="assets/mosaic/braking.jpg" alt="Braking Systems" /></div>
+          <span class="fp-item-grade">OEM · Aftermarket</span>
+          <h4>Braking &amp; ABS Modules</h4>
+          <p>Calipers, ventilated rotors, brake boosters, and ABS hydraulic units.</p>
+          <button type="button" class="fp-item-btn" onclick="prefillPart('Brake Caliper / ABS Module')">Request This
+            Part &rarr;</button>
+        </div>
+
+        <div class="fp-item-card">
+          <div class="fp-item-img"><img src="assets/mosaic/suspension.jpg" alt="Suspension & Steering" /></div>
+          <span class="fp-item-grade">Used OE · OEM · Aftermarket</span>
+          <h4>Suspension &amp; Steering</h4>
+          <p>Air struts, coilovers, forged control arms, and electric steering racks.</p>
+          <button type="button" class="fp-item-btn" onclick="prefillPart('Suspension Strut / Steering Rack')">Request
+            This Part &rarr;</button>
+        </div>
+      </div>
+
+      <!-- 5-Item Trust Strip -->
+      <div class="fp-trust-strip">
+        <div><strong>Verified Suppliers</strong><span>Vetted UAE &amp; MY yards</span></div>
+        <div><strong>VIN Cross-Check</strong><span>Exact fitment matching</span></div>
+        <div><strong>Photo Proof</strong><span>Shared before dispatch</span></div>
+        <div><strong>Air &amp; Sea Freight</strong><span>3–28 days worldwide</span></div>
+        <div><strong>No Portals</strong><span>Direct WhatsApp quotes</span></div>
+      </div>
+
+      <!-- Condition Guide -->
+      <div class="fp-cond-guide">
+        <div class="fp-cond-box">
+          <span class="fp-cond-kicker">01 · Cost-Effective Factory Fit</span>
+          <h4>Used (OE)</h4>
+          <p>Genuine original parts removed from inspected donor vehicles — ideal for engines, gearboxes, doors, and
+            body panels.</p>
+          <button type="button" onclick="pickConditionByName('Used')">Select Used &rarr;</button>
+        </div>
+        <div class="fp-cond-box">
+          <span class="fp-cond-kicker">02 · Brand New Manufacturer</span>
+          <h4>OEM New</h4>
+          <p>Factory-fresh genuine components sourced through authorised channels for exact tolerances and longevity.</p>
+          <button type="button" onclick="pickConditionByName('OEM')">Select OEM &rarr;</button>
+        </div>
+        <div class="fp-cond-box">
+          <span class="fp-cond-kicker">03 · Value &amp; Performance</span>
+          <h4>Aftermarket</h4>
+          <p>OE-compatible third-party replacements offering strong availability and budget flexibility across all makes.</p>
+          <button type="button" onclick="pickConditionByName('Aftermarket')">Select Aftermarket &rarr;</button>
+        </div>
+        <div class="fp-cond-box">
+          <span class="fp-cond-kicker">04 · Compare All Quotes</span>
+          <h4>Any available</h4>
+          <p>Let our sourcing desk quote Used OE, OEM New, and Aftermarket options side by side so you can choose.</p>
+          <button type="button" onclick="pickConditionByName('Any available')">Select Any &rarr;</button>
+        </div>
+      </div>
+
+      <!-- VIN & Enquiry Tips -->
+      <div class="fp-tips-grid">
+        <div class="fp-tip-card">
+          <span class="ab-pill-tag">VIN Guide</span>
+          <h4>Where to Find Your 17-Digit VIN</h4>
+          <p>Check the lower-left corner of your windshield (visible from outside), the driver-side door jamb sticker, or
+            your vehicle registration document. Sharing it helps us verify exact OEM part revisions.</p>
+        </div>
+        <div class="fp-tip-card">
+          <span class="ab-pill-tag">Faster Quotes</span>
+          <h4>Helpful Details to Mention</h4>
+          <p>For exterior or suspension items, note Left (LH) vs Right (RH), Front vs Rear, and 2WD vs 4WD/AWD. For
+            engines, adding the engine code or displacement speeds up matching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. FAQ + DARK CALLOUT BANNER ===================== -->
+  <section class="nw-faq-section" style="background: var(--concrete);">
+    <div class="container">
+      <div class="nw-faq-head">
+        <h2 class="nw-sec-heading" style="margin-bottom:0;">Frequently Asked<br><span>Part Enquiry Questions</span></h2>
+      </div>
+
+      <div class="nw-faq-grid">
+        <div class="nw-faq-col">
+          <div class="nw-faq-item open" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>What if my vehicle make or model isn't in the list?</span><span
+                class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Select <strong>Other / Not Listed</strong> in either the Vehicle Make or Vehicle Model
+              dropdown — manual text fields will appear automatically so you can type any vehicle.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Do I need to enter my VIN?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">VIN is optional, though sharing your 17-character VIN or chassis code helps our
+              sourcing specialists verify exact OEM part numbers faster.</div>
+          </div>
+        </div>
+
+        <div class="nw-faq-col">
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>What does "Any available" condition mean?</span><span
+                class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Choosing <strong>Any available</strong> lets our team quote all matching options —
+              Used OE, Brand New OEM, and Aftermarket — so you can compare price and lead time.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Is my enquiry submitted automatically on click?</span><span
+                class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">No. Clicking Submit Enquiry opens WhatsApp with your formatted request pre-filled —
+              nothing is received by NORBX until you actually send the WhatsApp message.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dark Bottom Callout Card -->
+      <div class="fp-bottom-dark">
+        <div>
+          <span class="ct-trade-kicker">Still Not Sure?</span>
+          <h3>Need help identifying a part number or bulk quote?</h3>
+          <p>Reach our UAE &amp; Malaysia sourcing desks directly for workshop or multi-part enquiries.</p>
+        </div>
+        <a href="contact.html" class="results-btn">
+          <span>Contact Sourcing Desk</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer-wrap">
+    <div class="footer-card">
+      <div class="footer-cta-row">
+        <div class="footer-cta-copy">
+          <h3>Keep up with NORBX.</h3>
+          <p>Source OEM, used &amp; aftermarket auto parts from UAE &amp; Malaysia with worldwide shipping.</p>
+        </div>
+        <div class="footer-cta-actions">
+          <a href="#part-enquiry-form" class="footer-pill-white">
+            <span>Find Your Part</span>
+            <span class="footer-pill-arrow">&rarr;</span>
+          </a>
+          <a href="https://wa.me/971000000000" target="_blank" class="footer-pill-wa">WhatsApp 24/7</a>
+        </div>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-wr">
+            <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" fill="#E8372B" opacity="0.9" />
+              </svg></div>
+            <div class="logo-wordmark"><span class="name" style="color:white">NOR<span>BX</span></span><span
+                class="sub">Auto Parts</span></div>
+          </div>
+          <p>Automotive parts sourcing from UAE &amp; Malaysia. Used, OEM and aftermarket components with worldwide
+            shipping.</p>
+          <div class="footer-social"><a href="https://wa.me/971000000000" target="_blank" title="WhatsApp">WA</a><a
+              href="#" title="Instagram">IG</a><a href="#" title="Facebook">FB</a><a href="#" title="eBay">EB</a></div>
+          <div class="parent-co">Part of <strong>Norbond Enterprises Group</strong></div>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Parts</span>
+          <ul>
+            <li><a href="index.html#categories">Engines</a></li>
+            <li><a href="index.html#categories">Transmissions</a></li>
+            <li><a href="index.html#categories">Braking Systems</a></li>
+            <li><a href="index.html#categories">AC &amp; Cooling</a></li>
+            <li><a href="index.html#categories">Suspension</a></li>
+            <li><a href="index.html#categories">Electrical</a></li>
+            <li><a href="index.html#categories">View All Categories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Company</span>
+          <ul>
+            <li><a href="about.html">About NORBX</a></li>
+            <li><a href="our-network.html">Our Network</a></li>
+            <li><a href="index.html#brands">Supported Brands</a></li>
+            <li><a href="#">eBay Store</a></li>
+            <li><a href="contact.html">B2B Enquiries</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Help</span>
+          <ul>
+            <li><a href="find-parts.html">Find Your Part</a></li>
+            <li><a href="https://wa.me/971000000000" target="_blank">WhatsApp Enquiry</a></li>
+            <li><a href="our-network.html">Shipping Info</a></li>
+            <li><a href="index.html#categories">Part Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NORBX Auto Parts · A Norbond Enterprises Group venture · norbxautoparts.com</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    // Website Configuration Settings
+    const SITE_CONFIG = {
+      whatsappNumber: '971000000000' // Configurable NORBX business WhatsApp number (international format without +)
+    };
+
+    // Structured Vehicle Make & Model Database
+    const VEHICLE_DATABASE = {
+      'Toyota': ['Corolla', 'Camry', 'Land Cruiser', 'Land Cruiser Prado', 'Hilux', 'RAV4', 'Yaris', 'Fortuner', 'Hiace', 'Prius', 'Alphard', 'Vellfire', '4Runner', 'Sequoia', 'Tundra'],
+      'Nissan': ['Patrol', 'Navara', 'X-Trail', 'Qashqai', 'Altima', 'Maxima', 'Sunny', 'Micra', 'Pathfinder', 'Armada', 'Murano', 'Juke', 'Note', 'Tiida'],
+      'Honda': ['Civic', 'Accord', 'CR-V', 'HR-V', 'Pilot', 'Odyssey', 'Jazz', 'City', 'Legend', 'Fit', 'Stream'],
+      'Mitsubishi': ['Pajero', 'L200', 'Outlander', 'Eclipse Cross', 'Galant', 'Lancer', 'Colt', 'Montero', 'Triton', 'ASX'],
+      'Hyundai': ['Tucson', 'Santa Fe', 'Elantra', 'Sonata', 'Accent', 'i10', 'i20', 'i30', 'Creta', 'Palisade', 'Kona'],
+      'Kia': ['Sportage', 'Sorento', 'Carnival', 'Stinger', 'Rio', 'Cerato', 'Optima', 'Mohave', 'Telluride', 'Seltos'],
+      'Ford': ['F-150', 'Explorer', 'Edge', 'Escape', 'Fusion', 'Focus', 'Ranger', 'Mustang', 'Expedition', 'EcoSport'],
+      'BMW': ['3 Series', '5 Series', '7 Series', 'X3', 'X5', 'X6', 'X7', '1 Series', '2 Series', '4 Series', 'M3', 'M5'],
+      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLE', 'GLS', 'A-Class', 'B-Class', 'G-Class', 'CLA', 'CLS'],
+      'Lexus': ['LX', 'GX', 'RX', 'NX', 'UX', 'ES', 'LS', 'IS', 'GS', 'RC', 'LC'],
+      'Land Rover': ['Defender', 'Discovery', 'Range Rover', 'Range Rover Sport', 'Range Rover Evoque', 'Freelander'],
+      'Mazda': ['CX-5', 'CX-9', 'Mazda3', 'Mazda6', 'MX-5', 'BT-50', 'CX-3', 'CX-30'],
+      'Suzuki': ['Jimny', 'Vitara', 'Swift', 'Alto', 'Baleno', 'Ignis', 'S-Cross', 'Grand Vitara'],
+      'Isuzu': ['D-Max', 'MU-X', 'Trooper', 'Rodeo'],
+      'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Renegade'],
+      'Chevrolet': ['Suburban', 'Tahoe', 'Traverse', 'Equinox', 'Silverado', 'Colorado', 'Captiva', 'Aveo', 'Cruze'],
+      'Dodge': ['Durango', 'Ram 1500', 'Challenger', 'Charger', 'Journey'],
+      'GMC': ['Sierra', 'Yukon', 'Terrain', 'Acadia', 'Envoy'],
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'TT', 'R8'],
+      'Volkswagen': ['Golf', 'Passat', 'Tiguan', 'Touareg', 'Polo', 'Jetta', 'Beetle', 'T-Roc', 'T-Cross'],
+      'Peugeot': ['208', '308', '508', '2008', '3008', '5008', 'Partner', 'Expert'],
+      'Renault': ['Clio', 'Megane', 'Kadjar', 'Koleos', 'Duster', 'Captur', 'Logan', 'Sandero']
+    };
+
+    const OTHER_OPTION = 'Other / Not Listed';
+    const MAKE_OPTIONS = [...Object.keys(VEHICLE_DATABASE), OTHER_OPTION];
+
+    const makeSearch = document.getElementById('fp-make-search');
+    const makeHidden = document.getElementById('fp-make');
+    const makeList = document.getElementById('fp-make-list');
+    const modelSelect = document.getElementById('fp-model');
+    const wrapManualMake = document.getElementById('wrap-manual-make');
+    const wrapManualModel = document.getElementById('wrap-manual-model');
+
+    // Populate quick hero dropdown
+    const quickMakeSel = document.getElementById('fp-quick-make');
+    const quickModelSel = document.getElementById('fp-quick-model');
+    MAKE_OPTIONS.forEach(m => {
+      const o = document.createElement('option');
+      o.value = m; o.textContent = m;
+      quickMakeSel.appendChild(o);
+    });
+
+    function syncQuickToMainMake(make) {
+      if (make) selectMake(make);
+      quickModelSel.innerHTML = '<option value="">Select Model</option>';
+      (VEHICLE_DATABASE[make] || []).forEach(mod => {
+        const o = document.createElement('option');
+        o.value = mod; o.textContent = mod;
+        quickModelSel.appendChild(o);
+      });
+      const oth = document.createElement('option');
+      oth.value = OTHER_OPTION; oth.textContent = OTHER_OPTION;
+      quickModelSel.appendChild(oth);
+    }
+
+    function syncQuickToMainModel(model) {
+      if (model) {
+        modelSelect.value = model;
+        handleModelChange();
+      }
+    }
+
+    function syncQuickToMainYear(year) {
+      if (year) document.getElementById('fp-year').value = year;
+    }
+
+    function focusMainForm() {
+      setTimeout(() => document.getElementById('fp-part').focus(), 450);
+    }
+
+    function prefillPart(partName) {
+      document.getElementById('fp-part').value = partName;
+      clearError('wrap-part', 'err-part');
+      document.getElementById('part-enquiry-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function pickBrand(brand) {
+      selectMake(brand);
+      document.getElementById('part-enquiry-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setTimeout(() => document.getElementById('fp-model').focus(), 450);
+    }
+
+    function pickConditionByName(cond) {
+      const btn = Array.from(document.querySelectorAll('#wrap-condition .cond-btn'))
+        .find(b => b.textContent.trim().replace(/\s+/g, ' ') === cond);
+      if (btn) selectPartCondition(btn, cond);
+      document.getElementById('part-enquiry-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function renderMakeOptions(filter = '') {
+      const q = filter.trim().toLowerCase();
+      const matches = MAKE_OPTIONS.filter(m => m.toLowerCase().includes(q) || m === OTHER_OPTION);
+      makeList.innerHTML = '';
+      matches.forEach(make => {
+        const li = document.createElement('li');
+        li.textContent = make;
+        li.setAttribute('role', 'option');
+        if (makeHidden.value === make) li.classList.add('selected');
+        li.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+          selectMake(make);
+        });
+        makeList.appendChild(li);
+      });
+    }
+
+    function selectMake(make) {
+      makeHidden.value = make;
+      makeSearch.value = make;
+      makeList.classList.remove('open');
+      clearError('wrap-make', 'err-make');
+      populateDependentModels(make);
+    }
+
+    function populateDependentModels(make) {
+      modelSelect.innerHTML = '';
+      if (make === OTHER_OPTION) {
+        wrapManualMake.style.display = 'block';
+        wrapManualModel.style.display = 'block';
+        modelSelect.innerHTML = `<option value="${OTHER_OPTION}">${OTHER_OPTION}</option>`;
+        modelSelect.value = OTHER_OPTION;
+        clearError('wrap-model', 'err-model');
+        return;
+      }
+
+      wrapManualMake.style.display = 'none';
+      wrapManualModel.style.display = 'none';
+      const models = VEHICLE_DATABASE[make] || [];
+      const placeholder = document.createElement('option');
+      placeholder.value = '';
+      placeholder.textContent = 'Select Model';
+      modelSelect.appendChild(placeholder);
+
+      models.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m;
+        opt.textContent = m;
+        modelSelect.appendChild(opt);
+      });
+
+      const otherOpt = document.createElement('option');
+      otherOpt.value = OTHER_OPTION;
+      otherOpt.textContent = OTHER_OPTION;
+      modelSelect.appendChild(otherOpt);
+    }
+
+    function handleModelChange() {
+      clearError('wrap-model', 'err-model');
+      if (modelSelect.value === OTHER_OPTION) {
+        wrapManualModel.style.display = 'block';
+      } else {
+        wrapManualModel.style.display = 'none';
+        clearError('wrap-manual-model', 'err-manual-model');
+      }
+    }
+
+    makeSearch.addEventListener('focus', () => {
+      renderMakeOptions(makeHidden.value === makeSearch.value ? '' : makeSearch.value);
+      makeList.classList.add('open');
+    });
+
+    makeSearch.addEventListener('input', () => {
+      makeHidden.value = '';
+      renderMakeOptions(makeSearch.value);
+      makeList.classList.add('open');
+    });
+
+    makeSearch.addEventListener('blur', () => {
+      setTimeout(() => {
+        makeList.classList.remove('open');
+        if (!makeHidden.value && makeSearch.value.trim()) {
+          const exact = MAKE_OPTIONS.find(m => m.toLowerCase() === makeSearch.value.trim().toLowerCase());
+          if (exact) selectMake(exact);
+          else makeSearch.value = '';
+        }
+      }, 150);
+    });
+
+    function selectPartCondition(btn, value) {
+      document.querySelectorAll('#wrap-condition .cond-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('fp-condition').value = value;
+      clearError('wrap-condition', 'err-condition');
+    }
+
+    function setError(wrapId, errId, message) {
+      document.getElementById(wrapId).classList.add('has-error');
+      document.getElementById(errId).textContent = message;
+    }
+
+    function clearError(wrapId, errId) {
+      const wrap = document.getElementById(wrapId);
+      const err = document.getElementById(errId);
+      if (wrap) wrap.classList.remove('has-error');
+      if (err) err.textContent = '';
+    }
+
+    function submitPartEnquiry() {
+      let firstInvalid = null;
+      const markInvalid = (wrapId, errId, msg) => {
+        setError(wrapId, errId, msg);
+        if (!firstInvalid) firstInvalid = document.getElementById(wrapId);
+      };
+
+      ['wrap-make', 'wrap-model', 'wrap-manual-make', 'wrap-manual-model', 'wrap-year', 'wrap-part', 'wrap-condition']
+        .forEach(id => document.getElementById(id).classList.remove('has-error'));
+      document.querySelectorAll('.field-error').forEach(el => { el.textContent = ''; });
+
+      const rawMake = makeHidden.value;
+      const rawModel = modelSelect.value;
+      const manualMake = document.getElementById('fp-manual-make').value.trim();
+      const manualModel = document.getElementById('fp-manual-model').value.trim();
+      const year = document.getElementById('fp-year').value;
+      const variant = document.getElementById('fp-variant').value.trim();
+      const part = document.getElementById('fp-part').value.trim();
+      const condition = document.getElementById('fp-condition').value;
+      const vin = document.getElementById('fp-vin').value.trim();
+
+      if (!rawMake) markInvalid('wrap-make', 'err-make', 'Please select a vehicle make.');
+      if (rawMake === OTHER_OPTION && !manualMake) markInvalid('wrap-manual-make', 'err-manual-make', 'Please enter the vehicle make.');
+
+      if (!rawModel) markInvalid('wrap-model', 'err-model', 'Please select a vehicle model.');
+      if ((rawMake === OTHER_OPTION || rawModel === OTHER_OPTION) && !manualModel) {
+        markInvalid('wrap-manual-model', 'err-manual-model', 'Please enter the vehicle model.');
+      }
+
+      if (!year) markInvalid('wrap-year', 'err-year', 'Please select a model year.');
+      if (!part) markInvalid('wrap-part', 'err-part', 'Please specify the required part.');
+      if (!condition) markInvalid('wrap-condition', 'err-condition', 'Please select a part condition.');
+
+      if (firstInvalid) {
+        firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      const finalMake = rawMake === OTHER_OPTION ? manualMake : rawMake;
+      const finalModel = (rawMake === OTHER_OPTION || rawModel === OTHER_OPTION) ? manualModel : rawModel;
+
+      const lines = [
+        'NEW PART ENQUIRY – NORBX',
+        `Vehicle Make: ${finalMake}`,
+        `Model: ${finalModel}`,
+        `Year: ${year}`
+      ];
+      if (variant) lines.push(`Variant: ${variant}`);
+      lines.push(`Required Part: ${part}`);
+      lines.push(`Condition Preference: ${condition}`);
+      if (vin) lines.push(`VIN: ${vin}`);
+      lines.push('Please share availability and quotation.');
+
+      const url = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+      window.open(url, '_blank');
+    }
+
+    function handleNavScroll() {
+      const nav = document.querySelector('nav');
+      if (!nav) return;
+      if (window.scrollY > 40) nav.classList.add('nav-scrolled');
+      else nav.classList.remove('nav-scrolled');
+    }
+    window.addEventListener('scroll', handleNavScroll, { passive: true });
+    handleNavScroll();
+  </script>
+</body>
+
+</html>

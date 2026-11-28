@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Our Network – NORBX Auto Parts under Norbond Enterprises Group connects UAE and Malaysia automotive parts suppliers with international customers via worldwide shipping." />
+  <title>Our Network – NORBX Auto Parts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== ANNOUNCEMENT BAR ===================== -->
+  <div class="announce-bar">
+    <p class="announce-item">Worldwide Shipping Available</p>
+    <span class="announce-sep"></span>
+    <p class="announce-item">Sourcing from <strong>UAE</strong> &amp; <strong>Malaysia</strong></p>
+    <span class="announce-sep"></span>
+    <p class="announce-item">Used · OEM · Aftermarket — <a href="find-parts.html" class="announce-highlight">WhatsApp
+        Enquiry 24/7</a></p>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" fill="#E8372B" opacity="0.9" />
+            <path d="M12 2V22M3 7L21 17M21 7L3 17" stroke="white" stroke-width="1" opacity="0.4" />
+          </svg>
+        </div>
+        <div class="logo-wordmark">
+          <span class="name">NOR<span>BX</span></span>
+          <span class="sub">Auto Parts</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="find-parts.html">Find Your Part</a></li>
+        <li><a href="our-network.html" class="nav-active">Our Network</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#" class="nav-ebay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+          eBay Store
+        </a>
+        <a href="find-parts.html" class="nav-cta">Request a Part</a>
+        <button class="nav-toggle" aria-label="Toggle Menu"
+          onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile-drawer" id="mobile-nav">
+    <a href="find-parts.html" onclick="this.parentElement.classList.remove('open')">Find Your Part</a>
+    <a href="our-network.html" onclick="this.parentElement.classList.remove('open')">Our Network</a>
+    <a href="about.html" onclick="this.parentElement.classList.remove('open')">About Us</a>
+    <a href="contact.html" onclick="this.parentElement.classList.remove('open')">Contact</a>
+    <div class="nav-mobile-actions">
+      <a href="#" class="nav-ebay">eBay Store</a>
+      <a href="find-parts.html" class="nav-cta"
+        onclick="document.getElementById('mobile-nav').classList.remove('open')">Request a Part</a>
+    </div>
+  </div>
+
+  <!-- ===================== 1. FULL-SCREEN LOGISTICS HERO ===================== -->
+  <section class="nw-hero">
+    <img src="assets/pexels-introspectivedsgn-34277922.jpg" alt="NORBX Global Supply Network" class="nw-hero-bg" />
+    <div class="nw-hero-overlay"></div>
+    <div class="container nw-hero-inner">
+      <div class="nw-hero-top">
+        <h1 class="nw-hero-title">Connected to the Source.<br><span>Shipped Worldwide.</span></h1>
+      </div>
+
+      <div class="nw-hero-bottom">
+        <div class="nw-hero-list">
+          <div class="nw-hero-item">
+            <span class="nw-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div>
+              <strong>UAE Sourcing Hub</strong>
+              <span>Sharjah &amp; Dubai yards for GCC-spec OEM &amp; clean donor assemblies</span>
+            </div>
+          </div>
+          <div class="nw-hero-item">
+            <span class="nw-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+              </svg>
+            </span>
+            <div>
+              <strong>Malaysia Sourcing Hub</strong>
+              <span>Selangor &amp; KL suppliers for JDM, Korean &amp; aftermarket parts</span>
+            </div>
+          </div>
+          <div class="nw-hero-item">
+            <span class="nw-hero-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" />
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </span>
+            <div>
+              <strong>Worldwide Freight</strong>
+              <span>Air express &amp; crated ocean shipping to 120+ countries</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nw-hero-cta-col">
+          <p>NORBX operates under <strong>Norbond Enterprises Group</strong> — sourcing used, OEM, and aftermarket
+            components through vetted suppliers across the UAE and Malaysia.</p>
+          <a href="#nw-quick-request" class="nw-hero-btn">
+            <span>Request a Part</span>
+            <span class="nw-btn-circle">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. CENTERED STATEMENT ===================== -->
+  <section class="nw-statement">
+    <div class="container">
+      <div class="nw-emblem" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" />
+          <path d="M12 2V22M3 7L21 17M21 7L3 17" opacity="0.55" />
+        </svg>
+      </div>
+      <p class="nw-statement-text">Operating under <strong>Norbond Enterprises Group</strong>, NORBX connects vetted
+        automotive suppliers across the <span>UAE</span> and <span>Malaysia</span> — delivering verified used OE,
+        genuine OEM, and aftermarket parts to customers worldwide.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 3. WHY OUR NETWORK (3 LINE-ART CARDS) ===================== -->
+  <section class="nw-why-section">
+    <div class="container">
+      <h2 class="nw-sec-heading">Why Choose Our Network</h2>
+      <div class="nw-why-grid">
+
+        <div class="nw-why-card">
+          <span class="nw-card-num">01</span>
+          <div class="nw-line-art">
+            <svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 58V28l22-12 22 12v30H18z" />
+              <path d="M62 34h36l6 10v14H62" />
+              <rect x="28" y="38" width="14" height="20" />
+              <rect x="46" y="38" width="8" height="10" />
+              <line x1="10" y1="58" x2="110" y2="58" />
+              <circle cx="74" cy="58" r="5" fill="#fff" />
+              <circle cx="94" cy="58" r="5" fill="#fff" />
+            </svg>
+          </div>
+          <div class="nw-why-meta">
+            <span>UAE &amp; Malaysia</span>
+            <h3>Direct Supplier Yards</h3>
+            <p class="nw-why-desc">Connected straight to Sharjah, Dubai, Selangor, and KL dismantlers and OEM stockists
+              with zero middleman markups.</p>
+          </div>
+        </div>
+
+        <div class="nw-why-card">
+          <span class="nw-card-num">02</span>
+          <div class="nw-line-art">
+            <svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="30" cy="48" r="14" />
+              <circle cx="30" cy="48" r="4" />
+              <path d="M44 48h34c10 0 16-6 16-14s-6-14-16-14H56" />
+              <circle cx="88" cy="20" r="6" />
+              <path d="M22 20h18M22 27h12" />
+              <polyline points="85 20 87 22 91 18" />
+            </svg>
+          </div>
+          <div class="nw-why-meta">
+            <span>Global Logistics</span>
+            <h3>Tracked Air &amp; Sea Freight</h3>
+            <p class="nw-why-desc">Daily air courier flights (3–7 days) and consolidated ocean freight (14–28 days) to
+              workshops and ports worldwide.</p>
+          </div>
+        </div>
+
+        <div class="nw-why-card">
+          <span class="nw-card-num">03</span>
+          <div class="nw-line-art">
+            <svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="24" y="16" width="44" height="44" rx="4" />
+              <line x1="33" y1="28" x2="59" y2="28" />
+              <line x1="33" y1="37" x2="55" y2="37" />
+              <line x1="33" y1="46" x2="49" y2="46" />
+              <rect x="74" y="28" width="24" height="32" rx="3" />
+              <path d="M80 38h12M80 46h8" />
+              <line x1="14" y1="60" x2="106" y2="60" />
+            </svg>
+          </div>
+          <div class="nw-why-meta">
+            <span>Export Ready</span>
+            <h3>Complete Documentation</h3>
+            <p class="nw-why-desc">Pre-dispatch WhatsApp photo verification, commercial invoices, packing lists, and
+              customs-ready airwaybills.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. HOW IT WORKS (STEP-BY-STEP) ===================== -->
+  <section class="nw-steps-section">
+    <div class="container">
+      <div class="nw-row-head">
+        <div>
+          <h2 class="nw-sec-heading" style="margin-bottom:0;">How it works<br><span>(Step-by-step)</span></h2>
+        </div>
+        <div class="nw-arrows">
+          <button type="button" class="nw-arr-btn" onclick="stepNetwork(-1)" aria-label="Previous step">&larr;</button>
+          <button type="button" class="nw-arr-btn nw-arr-active" onclick="stepNetwork(1)" aria-label="Next step">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="nw-steps-grid">
+        <div class="nw-step-card active" data-step="0" onclick="setNetworkStep(0)">
+          <h4>Submit a Request</h4>
+          <p>Share your vehicle make, model, year, and required part via WhatsApp — zero portal sign-ups.</p>
+          <span class="nw-step-ico">01</span>
+        </div>
+        <div class="nw-step-card" data-step="1" onclick="setNetworkStep(1)">
+          <h4>Dual-Hub Matching</h4>
+          <p>Our sourcing team queries vetted suppliers across UAE &amp; Malaysia for exact OEM or OE matches.</p>
+          <span class="nw-step-ico">02</span>
+        </div>
+        <div class="nw-step-card" data-step="2" onclick="setNetworkStep(2)">
+          <h4>Verify &amp; Quote</h4>
+          <p>Receive condition grade options, clear pricing, part photos, and landed shipping rates.</p>
+          <span class="nw-step-ico">03</span>
+        </div>
+        <div class="nw-step-card" data-step="3" onclick="setNetworkStep(3)">
+          <h4>Global Dispatch</h4>
+          <p>Export crating, commercial paperwork, and tracked air or sea delivery straight to your door.</p>
+          <span class="nw-step-ico">04</span>
+        </div>
+      </div>
+
+      <div class="nw-step-pills">
+        <button type="button" class="nw-step-pill active" onclick="setNetworkStep(0)">01</button>
+        <button type="button" class="nw-step-pill" onclick="setNetworkStep(1)">02</button>
+        <button type="button" class="nw-step-pill" onclick="setNetworkStep(2)">03</button>
+        <button type="button" class="nw-step-pill" onclick="setNetworkStep(3)">04</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. SOURCING HUBS & CORRIDORS (3 PHOTO CARDS) ===================== -->
+  <section class="nw-corridors-section">
+    <div class="container">
+      <div class="nw-row-head">
+        <h2 class="nw-sec-heading" style="margin-bottom:0;">Primary Markets<br><span>&amp; Global Reach</span></h2>
+        <a href="find-parts.html" class="arrow-link">Start Part Search</a>
+      </div>
+
+      <div class="nw-corridors-grid">
+        <div class="nw-corridor-photo">
+          <img src="assets/pexels-introspectivedsgn-34277922.jpg" alt="UAE Sourcing Hub" />
+          <div class="nw-corridor-shade"></div>
+          <div class="nw-cp-top">
+            <span class="nw-cp-num">01</span>
+            <span class="nw-cp-meta"><strong>UAE Hub</strong>Sharjah &amp; Dubai</span>
+          </div>
+          <p class="nw-cp-desc">GCC-spec genuine OEM spares, clean donor engines, and European/US SUV assemblies.</p>
+        </div>
+
+        <div class="nw-corridor-photo">
+          <img src="assets/mosaic/turbo.jpg" alt="Malaysia Sourcing Hub" />
+          <div class="nw-corridor-shade"></div>
+          <div class="nw-cp-top">
+            <span class="nw-cp-num">02</span>
+            <span class="nw-cp-meta"><strong>Malaysia Hub</strong>Selangor &amp; KL</span>
+          </div>
+          <p class="nw-cp-desc">Tested JDM &amp; Korean drivetrains, half-cuts, suspension, and quality aftermarket parts.</p>
+        </div>
+
+        <div class="nw-corridor-photo">
+          <img src="assets/mosaic/engine.jpg" alt="Worldwide Shipping" />
+          <div class="nw-corridor-shade"></div>
+          <div class="nw-cp-top">
+            <span class="nw-cp-num">03</span>
+            <span class="nw-cp-meta"><strong>Worldwide</strong>120+ Countries</span>
+          </div>
+          <p class="nw-cp-desc">Express air courier (3–7 days) and ISPM-15 crated ocean freight (14–28 days).</p>
+        </div>
+      </div>
+
+      <!-- Regional Transit Matrix -->
+      <div class="nw-regions-grid">
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>GCC &amp; Middle East</strong><span>2–4 Days</span></div>
+          <p>Saudi Arabia, Oman, Qatar, Kuwait &amp; Bahrain — road &amp; express air from Sharjah/Dubai.</p>
+        </div>
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>East &amp; West Africa</strong><span>5–18 Days</span></div>
+          <p>Kenya, Nigeria, Ghana, Tanzania &amp; South Africa — air spares &amp; crated sea engines.</p>
+        </div>
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>UK &amp; Europe</strong><span>4–16 Days</span></div>
+          <p>United Kingdom, Germany, France &amp; Netherlands — OEM modules, lighting &amp; performance.</p>
+        </div>
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>South &amp; SE Asia</strong><span>3–10 Days</span></div>
+          <p>India, Sri Lanka, Thailand &amp; Singapore — fast regional dispatch from KL &amp; Dubai.</p>
+        </div>
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>Australia &amp; NZ</strong><span>5–18 Days</span></div>
+          <p>Sydney, Melbourne, Perth &amp; Auckland — 4x4 drivetrains, diesels &amp; OEM body panels.</p>
+        </div>
+        <div class="nw-reg-card">
+          <div class="nw-reg-top"><strong>Americas</strong><span>5–24 Days</span></div>
+          <p>USA, Canada &amp; Caribbean — rare JDM/GCC OEM assemblies &amp; tracked air express.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. FULL-BLEED DELIVERY / SOURCING REQUEST BANNER ===================== -->
+  <section class="nw-banner-form" id="nw-quick-request">
+    <img src="assets/img11.webp" alt="Global Automotive Logistics" class="nw-bf-bg" />
+    <div class="nw-bf-overlay"></div>
+    <div class="container nw-bf-inner">
+      <h2>Submit a Sourcing Request</h2>
+      <p class="nw-bf-sub">Connect directly with our UAE &amp; Malaysia sourcing desks via WhatsApp.</p>
+      <div class="nw-bf-stack">
+        <input type="text" id="nw-vehicle" placeholder="Vehicle Make &amp; Model (e.g. Toyota Land Cruiser 2020)" />
+        <input type="text" id="nw-part" placeholder="Required Part (e.g. Complete Engine, Headlight)" />
+        <input type="text" id="nw-country" placeholder="Destination Country (e.g. Kenya, UK, Australia)" />
+        <button type="button" class="nw-bf-btn" onclick="submitNetworkQuick()">
+          <span>Send via WhatsApp</span>
+          <span class="nw-btn-circle">&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6.5. VEHICLE SEGMENTS & QUALITY BAR ===================== -->
+  <section class="nw-segments-section">
+    <div class="container">
+      <div class="nw-row-head">
+        <h2 class="nw-sec-heading" style="margin-bottom:0;">Vehicle Segments<br><span>Sourced Across Our Network</span></h2>
+        <a href="find-parts.html" class="arrow-link">Request Any Make</a>
+      </div>
+      <div class="nw-seg-grid">
+        <div class="nw-seg-card">
+          <span class="nw-seg-tag">Malaysia &amp; UAE</span>
+          <h4>Japanese &amp; Korean</h4>
+          <p>Toyota, Nissan, Lexus, Honda, Mitsubishi, Mazda, Suzuki, Hyundai &amp; Kia — engines, CVT gearboxes &amp;
+            body panels.</p>
+        </div>
+        <div class="nw-seg-card">
+          <span class="nw-seg-tag">UAE Primary</span>
+          <h4>GCC &amp; American 4x4</h4>
+          <p>Land Cruiser, Patrol, Ford F-150, Chevrolet Tahoe, GMC Yukon &amp; Jeep — V8 powertrains, transfer cases &amp;
+            cooling.</p>
+        </div>
+        <div class="nw-seg-card">
+          <span class="nw-seg-tag">UAE &amp; Malaysia</span>
+          <h4>European Luxury</h4>
+          <p>Mercedes-Benz, BMW, Audi, Land Rover, Porsche &amp; VW — air suspension, LED headlamps, turbos &amp; OEM
+            electronics.</p>
+        </div>
+        <div class="nw-seg-card">
+          <span class="nw-seg-tag">Global Supply</span>
+          <h4>Commercial &amp; Diesel</h4>
+          <p>Toyota Hilux, Hiace, Isuzu D-Max, Mitsubishi L200 &amp; Ford Ranger — injectors, differentials &amp; fleet
+            service kits.</p>
+        </div>
+      </div>
+
+      <div class="nw-metrics-bar">
+        <div><strong>99.2%</strong><span>VIN-Verified Fitment Rate</span></div>
+        <div><strong>&lt; 15 min</strong><span>Avg. WhatsApp Desk Reply</span></div>
+        <div><strong>3 Grades</strong><span>Used OE · OEM · Aftermarket</span></div>
+        <div><strong>ISPM-15</strong><span>Certified Export Crating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. FAQ ACCORDION ===================== -->
+  <section class="nw-faq-section">
+    <div class="container">
+      <div class="nw-faq-head">
+        <h2 class="nw-sec-heading" style="margin-bottom:0;">Got any questions?<br><span>We've got answers</span></h2>
+      </div>
+
+      <div class="nw-faq-grid">
+        <div class="nw-faq-col">
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Which markets do you source parts from?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Our primary sourcing hubs are located in the United Arab Emirates (Sharjah &amp; Dubai)
+              and Malaysia (Selangor &amp; Kuala Lumpur), giving buyers access to both GCC-spec and JDM/Korean/Continental
+              inventories.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Can I request both Used OE and Brand New OEM?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Yes. We supply genuine donor-removed Used (OE) assemblies, brand-new factory OEM
+              components, and OE-compatible aftermarket parts depending on your budget and vehicle needs.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Do you ship internationally to workshops?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Yes, we ship to over 120 countries worldwide via express air courier (3–7 business
+              days) or crated ocean freight (14–28 days) directly to your workshop, garage, or destination port.</div>
+          </div>
+        </div>
+
+        <div class="nw-faq-col">
+          <div class="nw-faq-item open" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>How do you verify part compatibility before dispatch?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Our sourcing specialists cross-check your vehicle make, model, year, and optional VIN
+              against supplier part numbers and share clear pre-dispatch photos on WhatsApp before shipping.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Do you handle bulk or B2B trade orders?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Absolutely. Workshops, fleet operators, and regional distributors can consolidate
+              multi-part orders into palletized air cargo or LCL/FCL ocean containers.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>How quickly will I receive a quote?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Most standard enquiries receive an initial response within 15 minutes on WhatsApp and
+              confirmed multi-hub availability within 24 hours.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. CLOSING STATEMENT ===================== -->
+  <section class="nw-statement nw-closing">
+    <div class="container">
+      <div class="nw-emblem" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" />
+          <path d="M12 2V22M3 7L21 17M21 7L3 17" opacity="0.55" />
+        </svg>
+      </div>
+      <p class="nw-statement-text">Questions or bulk workshop orders?<br>We're here to help — from single spares to
+        full container loads.<br><span>Let your next sourcing order be simple, verified, and on time.</span></p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer-wrap">
+    <div class="footer-card">
+      <div class="footer-cta-row">
+        <div class="footer-cta-copy">
+          <h3>Keep up with NORBX.</h3>
+          <p>Source OEM, used &amp; aftermarket auto parts from UAE &amp; Malaysia with worldwide shipping.</p>
+        </div>
+        <div class="footer-cta-actions">
+          <a href="find-parts.html" class="footer-pill-white">
+            <span>Find Your Part</span>
+            <span class="footer-pill-arrow">&rarr;</span>
+          </a>
+          <a href="https://wa.me/971000000000" target="_blank" class="footer-pill-wa">WhatsApp 24/7</a>
+        </div>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-wr">
+            <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" fill="#E8372B" opacity="0.9" />
+              </svg></div>
+            <div class="logo-wordmark"><span class="name" style="color:white">NOR<span>BX</span></span><span
+                class="sub">Auto Parts</span></div>
+          </div>
+          <p>Automotive parts sourcing from UAE &amp; Malaysia. Used, OEM and aftermarket components with worldwide
+            shipping.</p>
+          <div class="footer-social"><a href="https://wa.me/971000000000" target="_blank" title="WhatsApp">WA</a><a
+              href="#" title="Instagram">IG</a><a href="#" title="Facebook">FB</a><a href="#" title="eBay">EB</a></div>
+          <div class="parent-co">Part of <strong>Norbond Enterprises Group</strong></div>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Parts</span>
+          <ul>
+            <li><a href="index.html#categories">Engines</a></li>
+            <li><a href="index.html#categories">Transmissions</a></li>
+            <li><a href="index.html#categories">Braking Systems</a></li>
+            <li><a href="index.html#categories">AC &amp; Cooling</a></li>
+            <li><a href="index.html#categories">Suspension</a></li>
+            <li><a href="index.html#categories">Electrical</a></li>
+            <li><a href="index.html#categories">View All Categories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Company</span>
+          <ul>
+            <li><a href="about.html">About NORBX</a></li>
+            <li><a href="our-network.html">Our Network</a></li>
+            <li><a href="index.html#brands">Supported Brands</a></li>
+            <li><a href="#">eBay Store</a></li>
+            <li><a href="contact.html">B2B Enquiries</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col"><span class="footer-col-title">Help</span>
+          <ul>
+            <li><a href="find-parts.html">Find Your Part</a></li>
+            <li><a href="https://wa.me/971000000000" target="_blank">WhatsApp Enquiry</a></li>
+            <li><a href="our-network.html">Shipping Info</a></li>
+            <li><a href="index.html#categories">Part Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NORBX Auto Parts · A Norbond Enterprises Group venture · norbxautoparts.com</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    const WA_NUMBER = '971000000000';
+    let currentStep = 0;
+
+    function setNetworkStep(idx) {
+      currentStep = (idx + 4) % 4;
+      document.querySelectorAll('.nw-step-card').forEach((c, i) => c.classList.toggle('active', i === currentStep));
+      document.querySelectorAll('.nw-step-pill').forEach((p, i) => p.classList.toggle('active', i === currentStep));
+    }
+    function stepNetwork(delta) {
+      setNetworkStep(currentStep + delta);
+    }
+
+    function submitNetworkQuick() {
+      const vehicle = document.getElementById('nw-vehicle').value.trim();
+      const part = document.getElementById('nw-part').value.trim();
+      const country = document.getElementById('nw-country').value.trim();
+      if (!vehicle || !part) {
+        alert('Please enter your vehicle make/model and the required part.');
+        return;
+      }
+      const msg = `OUR NETWORK ENQUIRY – NORBX\n─────────────────────────\nVehicle: ${vehicle}\nRequired Part: ${part}${country ? '\nDestination: ' + country : ''}\n─────────────────────────\nPlease share availability across UAE/Malaysia hubs and shipping options.`;
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function handleNavScroll() {
+      const nav = document.querySelector('nav');
+      if (!nav) return;
+      if (window.scrollY > 40) nav.classList.add('nav-scrolled');
+      else nav.classList.remove('nav-scrolled');
+    }
+    window.addEventListener('scroll', handleNavScroll, { passive: true });
+    handleNavScroll();
+  </script>
+</body>
+
+</html>
