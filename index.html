@@ -129,11 +129,11 @@
     <!-- Top-right sourcing badge -->
 
 
-    <!-- Center-right Quick Part Finder Box -->
+    <!-- Center-right Quick WhatsApp Enquiry Box -->
     <div class="hero-finder-box">
       <div class="hf-header">
-        <span class="hf-title">Quick Part Finder</span>
-        <span class="hf-badge">Direct WhatsApp Quote</span>
+        <span class="hf-title">Quick Part Enquiry</span>
+        <span class="hf-badge">Sent via WhatsApp</span>
       </div>
 
       <div id="hf-panel-vehicle" class="hf-grid">
@@ -180,19 +180,37 @@
           <input type="text" id="h-part" placeholder="Required Part (e.g. Alternator, Engine)"
             aria-label="Required Part" />
         </div>
+        <div class="hf-field hf-field-full">
+          <input type="text" id="h-vin" placeholder="VIN / Chassis Number (Optional — for exact OEM fitment)"
+            aria-label="VIN Number" />
+        </div>
         <button type="button" class="hf-submit" onclick="heroEnquiry()">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.013 22l4.927-1.41A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182c-1.72 0-3.313-.484-4.663-1.32l-.334-.198-3.456.99.978-3.586-.218-.347A8.168 8.168 0 013.818 12C3.818 7.48 7.48 3.818 12 3.818c4.521 0 8.183 3.661 8.183 8.182 0 4.52-3.662 8.182-8.183 8.182z" />
           </svg>
-          <span>Search Part</span>
+          <span>Request via WhatsApp</span>
         </button>
       </div>
 
       <div class="hf-hint">
-        e.g. Toyota Land Cruiser 2021 · Complete Engine, Headlight, Brake Caliper
+        Opens WhatsApp with your enquiry details — not submitted until you send
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDITORIAL STATEMENT ===================== -->
+  <section class="nw-statement">
+    <div class="container">
+      <div class="nw-emblem" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" />
+          <path d="M12 2V22M3 7L21 17M21 7L3 17" opacity="0.55" />
+        </svg>
+      </div>
+      <p class="nw-statement-text">Operating under <strong>Norbond Enterprises Group</strong>, NORBX connects vetted
+        automotive suppliers across the <span>UAE</span> and <span>Malaysia</span> — delivering verified Used OE,
+        OEM New, and Aftermarket parts to 120+ countries.</p>
     </div>
   </section>
 
@@ -891,10 +909,106 @@
     <div class="about-right">
       <img src="assets/1a563fc3441579d4d53aad28cb0ff486.jpg" alt="Automotive engineering" />
       <div class="about-right-overlay"></div>
+      <div class="ab-quote-box" style="bottom: 96px;">
+        <span class="ab-quote-mark">&ldquo;</span>
+        <p>Our focus is to simplify automotive parts sourcing through supplier connectivity, accessible product
+          information and coordinated international supply.</p>
+        <span class="ab-quote-author">— Norbond Enterprises Group</span>
+      </div>
       <div class="about-stat-strip">
         <div class="about-stat"><strong>2<span>+</span></strong><em>Sourcing Markets</em></div>
         <div class="about-stat"><strong>500<span>+</span></strong><em>Part Categories</em></div>
         <div class="about-stat"><strong>24<span>/7</span></strong><em>WhatsApp Support</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CAPABILITIES ACCORDION ===================== -->
+  <section class="ab-chapters-section">
+    <div class="container">
+      <div class="ab-chapters-head">
+        <span class="ab-pill-tag">Capabilities</span>
+        <p class="ab-chapters-intro">Explore how NORBX sources, verifies, and delivers<br>automotive parts worldwide.</p>
+      </div>
+
+      <div class="ab-accordion">
+        <div class="ab-chapter active">
+          <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+            <span class="ab-ch-num">01</span>
+            <span class="ab-ch-title">UAE &amp; Malaysia Multi-Hub Stock</span>
+            <span class="ab-ch-btn" aria-hidden="true"></span>
+          </button>
+          <div class="ab-chapter-body">
+            <div class="ab-ch-details">
+              <div class="ab-ch-details-left">
+                <span class="ab-pill-tag">01 / Dual Hubs</span>
+                <div class="ab-big-stat">24<sup>h</sup></div>
+                <span class="ab-big-stat-label">Typical Stock Confirmation</span>
+              </div>
+              <div class="ab-ch-details-right">
+                <p class="ab-ch-lead">Querying Sharjah, Dubai, Selangor, and Kuala Lumpur yards simultaneously gives
+                  you deeper availability across GCC, JDM, Korean, European, and American models.</p>
+                <div class="ab-ch-subrow">
+                  <strong>Three Verified Part Grades</strong>
+                  <p>Used (OE) donor assemblies, brand-new factory OEM components, and OE-compatible aftermarket lines.</p>
+                  <a href="our-network.html" class="ab-ch-cta"><span>Explore Our Network</span><span class="ab-ch-cta-dot">&rarr;</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ab-chapter">
+          <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+            <span class="ab-ch-num">02</span>
+            <span class="ab-ch-title">VIN &amp; Part-Number Verification</span>
+            <span class="ab-ch-btn" aria-hidden="true"></span>
+          </button>
+          <div class="ab-chapter-body">
+            <div class="ab-ch-details">
+              <div class="ab-ch-details-left">
+                <span class="ab-pill-tag">02 / Verification</span>
+                <div class="ab-big-stat">VIN</div>
+                <span class="ab-big-stat-label">Optional Chassis Cross-Check</span>
+              </div>
+              <div class="ab-ch-details-right">
+                <p class="ab-ch-lead">Every enquiry is cross-checked by make, model, year, and optional VIN before
+                  dispatch — with condition photos sent directly to your WhatsApp.</p>
+                <div class="ab-ch-subrow">
+                  <strong>Zero Guesswork</strong>
+                  <p>Prevent costly cross-border returns by verifying serial numbers and connector types up front.</p>
+                  <a href="find-parts.html" class="ab-ch-cta"><span>Submit Vehicle &amp; VIN</span><span class="ab-ch-cta-dot">&rarr;</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ab-chapter">
+          <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+            <span class="ab-ch-num">03</span>
+            <span class="ab-ch-title">Worldwide Air &amp; Sea Logistics</span>
+            <span class="ab-ch-btn" aria-hidden="true"></span>
+          </button>
+          <div class="ab-chapter-body">
+            <div class="ab-ch-details">
+              <div class="ab-ch-details-left">
+                <span class="ab-pill-tag">03 / Global Freight</span>
+                <div class="ab-big-stat">120<sup>+</sup></div>
+                <span class="ab-big-stat-label">Countries Served Worldwide</span>
+              </div>
+              <div class="ab-ch-details-right">
+                <p class="ab-ch-lead">From overnight air express parcels for ECUs and sensors to ISPM-15 wooden
+                  crates for complete engines and transmissions, we ship straight to your workshop.</p>
+                <div class="ab-ch-subrow">
+                  <strong>B2C &amp; B2B Workshop Ready</strong>
+                  <p>Consolidated packing, commercial invoices, and live airwaybill tracking included.</p>
+                  <a href="contact.html" class="ab-ch-cta"><span>Contact Logistics Desk</span><span class="ab-ch-cta-dot">&rarr;</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -995,6 +1109,10 @@
               <div class="form-field form-col-span">
                 <label>Required Part *</label>
                 <input type="text" id="f-part" placeholder="e.g. Complete Engine, Front Bumper, Alternator" />
+              </div>
+              <div class="form-field form-col-span">
+                <label>VIN / Chassis Number (Optional)</label>
+                <input type="text" id="f-vin" placeholder="e.g. 17-character VIN for exact OEM matching" />
               </div>
               <div class="form-field form-col-span">
                 <label>Part Condition *</label>
@@ -1154,122 +1272,110 @@
           </a>
         </div>
 
-        <!-- 2-Column Accordion Grid -->
-        <div class="faq-grid">
-
-          <!-- Column 1 -->
-          <div class="faq-col">
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>How do you verify vehicle compatibility?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+        <!-- Numbered Chapter-Style FAQ Accordion -->
+        <div class="ab-accordion faq-chapters">
+          <div class="ab-chapter active">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">01</span>
+              <span class="ab-ch-title faq-ch-title">How do you verify vehicle compatibility?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>We cross-reference your vehicle make, model, year, engine code, and VIN directly with official OEM
                   parts catalogs to ensure 100% exact fitment before sourcing or dispatching.</p>
               </div>
             </div>
+          </div>
 
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>How long does international delivery take?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+          <div class="ab-chapter">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">02</span>
+              <span class="ab-ch-title faq-ch-title">How long does international delivery take?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>Air express shipping takes approximately 3 to 7 business days worldwide. Ocean freight for heavy
                   components such as complete engines and transmissions takes 14 to 28 days depending on your
                   destination port.</p>
               </div>
             </div>
+          </div>
 
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>Will I get a warranty or guarantee on my parts?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+          <div class="ab-chapter">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">03</span>
+              <span class="ab-ch-title faq-ch-title">Will I get a warranty or guarantee on my parts?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>Yes. Brand new OEM components carry standard manufacturer warranties. Tested used assemblies undergo
                   diagnostic inspection prior to packing and include a functional startup warranty.</p>
               </div>
             </div>
           </div>
 
-          <!-- Column 2 -->
-          <div class="faq-col">
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>How much will the part and shipping quote cost?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+          <div class="ab-chapter">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">04</span>
+              <span class="ab-ch-title faq-ch-title">How much will the part and shipping quote cost?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>All part quotations are completely free with zero obligation. You receive an itemized breakdown
                   including component price, photos/inspection report, and transparent shipping costs.</p>
               </div>
             </div>
+          </div>
 
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>Do you supply genuine OEM or aftermarket parts?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+          <div class="ab-chapter">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">05</span>
+              <span class="ab-ch-title faq-ch-title">Do you supply genuine OEM or aftermarket parts?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>We supply both! You can select between genuine used OE donor parts, brand new factory-boxed OEM
                   units, or high-performance certified aftermarket options depending on your preference.</p>
               </div>
             </div>
+          </div>
 
-            <div class="faq-item" onclick="toggleFaq(this)">
-              <div class="faq-question">
-                <span>Can you ship directly to my mechanic or workshop?</span>
-                <div class="faq-toggle-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </div>
-              </div>
-              <div class="faq-answer">
+          <div class="ab-chapter">
+            <button type="button" class="ab-chapter-trigger" onclick="toggleChapter(this)">
+              <span class="ab-ch-num">06</span>
+              <span class="ab-ch-title faq-ch-title">Can you ship directly to my mechanic or workshop?</span>
+              <span class="ab-ch-btn" aria-hidden="true"></span>
+            </button>
+            <div class="ab-chapter-body">
+              <div class="faq-ch-answer">
                 <p>Absolutely. We coordinate direct workshop delivery worldwide with commercial carrier waybills and
                   notify your garage technician when the shipment is en route.</p>
               </div>
             </div>
           </div>
-
         </div>
       </div>
 
 
+    </div>
+  </section>
+
+  <!-- ===================== CLOSING STATEMENT ===================== -->
+  <section class="nw-statement nw-closing">
+    <div class="container">
+      <div class="nw-emblem" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" />
+          <path d="M12 2V22M3 7L21 17M21 7L3 17" opacity="0.55" />
+        </svg>
+      </div>
+      <p class="nw-statement-text">Questions or bulk workshop orders?<br>We're here to help — from single spares to
+        full container loads.<br><span>Let your next sourcing order be simple, verified, and on time.</span></p>
     </div>
   </section>
 
@@ -1404,13 +1510,14 @@
       const year = document.getElementById('f-year').value;
       const variant = document.getElementById('f-variant').value;
       const part = document.getElementById('f-part').value;
+      const vin = document.getElementById('f-vin').value.trim();
       const condition = selectedCondition;
       if (!make) { alert('Please select a Vehicle Make.'); return; }
       if (!model) { alert('Please select a Vehicle Model.'); return; }
       if (!year) { alert('Please select a Year.'); return; }
       if (!part) { alert('Please enter the Required Part.'); return; }
       if (!condition) { alert('Please select a Part Condition.'); return; }
-      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────\nVehicle Make: ${make}\nModel: ${model}\nYear: ${year}${variant ? '\nVariant: ' + variant : ''}\nRequired Part: ${part}\nCondition Preference: ${condition}\n─────────────────────────\nPlease share availability and quotation.`;
+      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────\nVehicle Make: ${make}\nModel: ${model}\nYear: ${year}${variant ? '\nVariant: ' + variant : ''}\nRequired Part: ${part}\nCondition Preference: ${condition}${vin ? '\nVIN: ' + vin : ''}\n─────────────────────────\nPlease share availability and quotation.`;
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
@@ -1419,17 +1526,19 @@
       const model = document.getElementById('h-model').value;
       const year = document.getElementById('h-year').value;
       const part = document.getElementById('h-part').value.trim();
+      const vin = document.getElementById('h-vin').value.trim();
       if (make && !part) {
         document.getElementById('f-make').value = make;
         updateModels();
         if (model) document.getElementById('f-model').value = model;
         if (year) document.getElementById('f-year').value = year;
+        if (vin) document.getElementById('f-vin').value = vin;
         document.getElementById('finder').scrollIntoView({ behavior: 'smooth' });
         setTimeout(() => document.getElementById('f-part').focus(), 450);
         return;
       }
       if (!make && !part) { alert('Please select a vehicle brand or enter a part name.'); return; }
-      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────${make ? '\nVehicle Make: ' + make : ''}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}\nRequired Part: ${part}\n─────────────────────────\nPlease share availability and quotation.`;
+      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────${make ? '\nVehicle Make: ' + make : ''}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}\nRequired Part: ${part}${vin ? '\nVIN: ' + vin : ''}\n─────────────────────────\nPlease share availability and quotation.`;
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
@@ -1490,6 +1599,15 @@
       });
     }
     buildBrands();
+
+    // Chapter accordion toggle (only 1 open at a time per accordion)
+    function toggleChapter(btn) {
+      const item = btn.closest('.ab-chapter');
+      const acc = btn.closest('.ab-accordion');
+      const isOpen = item.classList.contains('active');
+      acc.querySelectorAll('.ab-chapter').forEach(ch => ch.classList.remove('active'));
+      if (!isOpen) item.classList.add('active');
+    }
 
     // FAQ accordion toggle
     function toggleFaq(card) {

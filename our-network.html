@@ -365,6 +365,7 @@
       <div class="nw-bf-stack">
         <input type="text" id="nw-vehicle" placeholder="Vehicle Make &amp; Model (e.g. Toyota Land Cruiser 2020)" />
         <input type="text" id="nw-part" placeholder="Required Part (e.g. Complete Engine, Headlight)" />
+        <input type="text" id="nw-vin" placeholder="VIN / Chassis Number (Optional)" />
         <input type="text" id="nw-country" placeholder="Destination Country (e.g. Kenya, UK, Australia)" />
         <button type="button" class="nw-bf-btn" onclick="submitNetworkQuick()">
           <span>Send via WhatsApp</span>
@@ -568,12 +569,13 @@
     function submitNetworkQuick() {
       const vehicle = document.getElementById('nw-vehicle').value.trim();
       const part = document.getElementById('nw-part').value.trim();
+      const vin = document.getElementById('nw-vin').value.trim();
       const country = document.getElementById('nw-country').value.trim();
       if (!vehicle || !part) {
         alert('Please enter your vehicle make/model and the required part.');
         return;
       }
-      const msg = `OUR NETWORK ENQUIRY – NORBX\n─────────────────────────\nVehicle: ${vehicle}\nRequired Part: ${part}${country ? '\nDestination: ' + country : ''}\n─────────────────────────\nPlease share availability across UAE/Malaysia hubs and shipping options.`;
+      const msg = `OUR NETWORK ENQUIRY – NORBX\n─────────────────────────\nVehicle: ${vehicle}\nRequired Part: ${part}${vin ? '\nVIN: ' + vin : ''}${country ? '\nDestination: ' + country : ''}\n─────────────────────────\nPlease share availability across UAE/Malaysia hubs and shipping options.`;
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 

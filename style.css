@@ -5437,6 +5437,15 @@ nav.nav-scrolled .nav-links a.nav-active {
   .fp-cond-guide, .fp-tips-grid { grid-template-columns: 1fr; }
 }
 
+/* Numbered Chapter-Style FAQ */
+.faq-chapters { max-width: 960px; margin: 40px auto 0; }
+.faq-ch-title { font-size: clamp(17px, 2vw, 24px); }
+.faq-ch-answer { padding-left: 72px; max-width: 760px; }
+.faq-ch-answer p { font-size: 14.5px; line-height: 1.75; color: var(--steel); }
+@media (max-width: 720px) {
+  .faq-ch-answer { padding-left: 44px; }
+}
+
 
 
 
