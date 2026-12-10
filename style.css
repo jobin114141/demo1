@@ -614,6 +614,41 @@ nav.nav-scrolled .site-logo-img {
       filter: invert(1) grayscale(0%);
     }
     .brand-logo-name { font-size: 11px; font-weight: 600; color: var(--steel); letter-spacing: 0.04em; text-align: center; }
+    .brand-logo-more { text-decoration: none; cursor: default; }
+    .brand-more-icon {
+      width: 56px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--concrete);
+      border: 1px solid var(--silver);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: var(--graphite);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      transition: border-color var(--transition), color var(--transition), background var(--transition), transform var(--transition);
+    }
+    .brand-more-icon .brand-more-plus {
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      transition: color var(--transition);
+    }
+    .brand-logo-more:hover .brand-more-icon {
+      border-color: var(--orange);
+      background: var(--orange);
+      color: var(--white);
+      transform: scale(1.08);
+    }
+    .brand-logo-more:hover .brand-more-icon .brand-more-plus {
+      color: var(--white);
+    }
+    .brand-logo-more:hover .brand-logo-name {
+      color: var(--orange);
+    }
 
     /* ============================================================
        NETWORK
@@ -662,8 +697,66 @@ nav.nav-scrolled .site-logo-img {
     .network-hl-icon svg { width: 16px; height: 16px; }
     .network-hl strong { display: block; font-size: 13.5px; font-weight: 700; color: var(--graphite); margin-bottom: 2px; }
     .network-hl span { font-size: 12px; color: var(--steel); line-height: 1.5; }
+    .network-locations-panel {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .network-loc-card {
+      background: var(--concrete);
+      border: 1px solid var(--silver);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .network-loc-card:hover {
+      background: var(--white);
+      border-color: var(--orange);
+      transform: translateY(-2px);
+    }
+    .network-loc-card.network-loc-wide {
+      grid-column: 1 / -1;
+    }
+    .network-loc-code {
+      width: 44px;
+      height: 30px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 1px solid var(--silver);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--white);
+      transition: transform var(--transition), border-color var(--transition);
+    }
+    .network-loc-code svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .network-loc-card:hover .network-loc-code {
+      border-color: var(--orange);
+      transform: scale(1.06);
+    }
+    .network-loc-info strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--graphite);
+      margin-bottom: 2px;
+    }
+    .network-loc-info span {
+      font-size: 12px;
+      color: var(--steel);
+      line-height: 1.4;
+    }
     @media (max-width: 640px) {
-      .network-highlights { grid-template-columns: 1fr; gap: 16px; }
+      .network-locations-panel { grid-template-columns: 1fr; }
+      .network-loc-card.network-loc-wide { grid-column: auto; }
     }
     .network-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
     .network-card {
@@ -1539,15 +1632,15 @@ nav.nav-scrolled .site-logo-img {
    WHY SECTION V2
 ============================================================ */
 .why-section-v2 {
-  padding: 88px 0 36px;
+  padding: 88px 0;
   background: var(--white);
   border-top: 1px solid var(--silver);
 }
 .why-v2-inner {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 80px;
-  align-items: start;
+  grid-template-columns: 1fr 1.55fr;
+  gap: 64px;
+  align-items: center;
 }
 .why-v2-title {
   font-family: 'Inter', sans-serif;
@@ -1627,6 +1720,9 @@ nav.nav-scrolled .site-logo-img {
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: 260px 260px;
   gap: 14px;
+}
+.mosaic-grid.categories-mosaic {
+  margin-bottom: 40px;
 }
 .mosaic-item {
   position: relative;
