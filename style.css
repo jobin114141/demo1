@@ -1146,7 +1146,7 @@ nav.nav-scrolled .site-logo-img {
       .ebay-right { align-items: flex-start; }
     }
     @media (max-width: 720px) {
-      .announce-bar { flex-direction: column; gap: 4px; padding: 10px 24px; }
+      .announce-bar { flex-direction: column; gap: 3px; padding: 8px 16px; background: #111315; }
       .announce-sep { display: none; }
       .nav-links, .nav-ebay { display: none; }
       .cats-grid { grid-template-columns: 1fr; }
@@ -6166,6 +6166,11 @@ nav.nav-scrolled .nav-links a.nav-active {
   .norbx-modal-grid { grid-template-columns: 1fr; }
   .norbx-modal-conds { grid-template-columns: repeat(2, 1fr); }
   .norbx-modal-card { padding: 24px 18px; }
+}
+@media (max-width: 720px) {
+  .hero, .ab-hero, .nw-hero, .fp-hero {
+    margin-top: -76px !important;
+  }
 }
 
 
