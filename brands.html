@@ -75,12 +75,23 @@
         <img src="assets/company_logo/Artboard 1 copy 5.png" alt="NORBX Auto Parts" class="site-logo-img" />
       </a>
       <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="find-parts.html">Find my Part</a></li>
+        <li><a href="brands.html" class="nav-active">Brands</a></li>
+        <li><a href="our-network.html">Network</a></li>
         <li><a href="about.html">About Us</a></li>
-        <li><a href="find-parts.html">Find Your Part</a></li>
-        <li><a href="our-network.html">Our Network</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="nav-right">
+        <a href="https://www.ebay.com/sch/i.html?_nkw=car+spare+parts&amp;_sacat=6030" target="_blank" rel="noopener noreferrer" class="nav-ebay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+          eBay Store
+        </a>
         <a href="find-parts.html" class="nav-cta">Request a Part</a>
         <button class="nav-toggle" aria-label="Toggle Menu"
           onclick="document.getElementById('mobile-nav').classList.toggle('open')">
@@ -94,60 +105,59 @@
     </div>
   </nav>
   <div class="nav-mobile-drawer" id="mobile-nav">
+    <a href="index.html" onclick="this.parentElement.classList.remove('open')">Home</a>
+    <a href="find-parts.html" onclick="this.parentElement.classList.remove('open')">Find my Part</a>
+    <a href="brands.html" onclick="this.parentElement.classList.remove('open')">Brands</a>
+    <a href="our-network.html" onclick="this.parentElement.classList.remove('open')">Network</a>
     <a href="about.html" onclick="this.parentElement.classList.remove('open')">About Us</a>
-    <a href="find-parts.html" onclick="this.parentElement.classList.remove('open')">Find Your Part</a>
-    <a href="our-network.html" onclick="this.parentElement.classList.remove('open')">Our Network</a>
     <a href="contact.html" onclick="this.parentElement.classList.remove('open')">Contact</a>
     <div class="nav-mobile-actions">
+      <a href="https://www.ebay.com/sch/i.html?_nkw=car+spare+parts&amp;_sacat=6030" target="_blank" rel="noopener noreferrer" class="nav-ebay">eBay Store</a>
       <a href="find-parts.html" class="nav-cta"
         onclick="document.getElementById('mobile-nav').classList.remove('open')">Request a Part</a>
     </div>
   </div>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="fp-hero" style="min-height: 62vh; padding: 140px 0 72px;">
-    <img src="assets/Automotive Parts Studio Showcase.webp"
-      alt="NORBX supported vehicle brands and genuine OEM automotive parts showcase"
-      title="Global Vehicle Brands – NORBX Auto Parts" class="fp-hero-bg" fetchpriority="high" />
-    <div class="fp-hero-overlay"></div>
-
-    <div class="container fp-hero-inner" style="justify-content: center; text-align: center;">
-      <div class="fp-hero-center" style="margin: 0 auto;">
-        <span class="fp-hero-pill">All Major Manufacturers</span>
-        <h1 class="fp-hero-title">Global Brands.<br><span>Genuine Fitment.</span></h1>
-        <p class="fp-hero-sub" style="margin-bottom: 28px;">From German engineering and Japanese reliability to American,
-          British, and European marques — we source Used OE, OEM New, and Aftermarket components worldwide.</p>
-        <div style="display: flex; justify-content: center;">
-          <a href="find-parts.html" class="hero-pill-primary">
-            <span>Find My Parts</span>
-            <span class="hero-pill-arrow">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </span>
-          </a>
-        </div>
+  <!-- ===================== 1. EDITORIAL HERO ===================== -->
+  <section class="ab-hero">
+    <img src="assets/brands-hero-studio.jpg"
+      alt="NORBX multi-brand studio lineup of German, Japanese, and British vehicles for OEM and used auto parts"
+      title="Global Vehicle Brands – NORBX Auto Parts" class="ab-hero-bg" fetchpriority="high" />
+    <div class="ab-hero-overlay"></div>
+    <div class="container ab-hero-content">
+      <div class="ab-hero-top">
+        <h1 class="ab-hero-title">Global Brands.<br>Genuine Fitment.</h1>
+      </div>
+      <div class="ab-hero-mid">
+        <a href="find-parts.html" class="ab-hero-link">Find My Parts &rarr;</a>
+        <p class="ab-hero-lead">From German precision engineering and Japanese reliability to American, British, and
+          European marques — we source <strong>Used OE, OEM New, and Aftermarket</strong> components worldwide.</p>
+      </div>
+      <div class="ab-hero-bar">
+        <span>NORBX Auto Parts</span>
+        <span class="ab-hero-bar-mid">German · Japanese · US · UK · Korean &amp; European Marques</span>
+        <a href="#brands-showcase" class="ab-scroll-pill">Scroll Down &darr;</a>
       </div>
     </div>
   </section>
 
-  <!-- ===================== BRANDS SHOWCASE (GERMAN > JAPAN > US > UK > REST) ===================== -->
+  <!-- ===================== 2. BRANDS DIRECTORY (GERMAN > JAPAN > US > UK > REST) ===================== -->
   <section class="bp-filter-section" id="brands-showcase">
     <div class="container">
       <div class="bp-filter-bar">
         <div>
-          <span class="tag">Vehicle Manufacturers</span>
+          <span class="tag">Manufacturer Directory</span>
           <h2 class="section-title" style="margin-top:12px;">Brands We Source For.</h2>
         </div>
-        <div class="bp-filter-tabs" role="tablist" aria-label="Filter brands by region">
-          <button type="button" class="bp-tab active" onclick="filterRegion('all', this)">All Brands</button>
-          <button type="button" class="bp-tab" onclick="filterRegion('german', this)">German</button>
-          <button type="button" class="bp-tab" onclick="filterRegion('japan', this)">Japanese</button>
-          <button type="button" class="bp-tab" onclick="filterRegion('us', this)">US</button>
-          <button type="button" class="bp-tab" onclick="filterRegion('uk', this)">UK</button>
-          <button type="button" class="bp-tab" onclick="filterRegion('rest', this)">Korean &amp; European</button>
+        <div class="bp-controls-wrap">
+          <div class="bp-filter-tabs" role="tablist" aria-label="Filter brands by region">
+            <button type="button" class="bp-tab active" onclick="filterRegion('all', this)">All Brands</button>
+            <button type="button" class="bp-tab" onclick="filterRegion('german', this)">German</button>
+            <button type="button" class="bp-tab" onclick="filterRegion('japan', this)">Japanese</button>
+            <button type="button" class="bp-tab" onclick="filterRegion('us', this)">US</button>
+            <button type="button" class="bp-tab" onclick="filterRegion('uk', this)">UK</button>
+            <button type="button" class="bp-tab" onclick="filterRegion('rest', this)">Korean &amp; European</button>
+          </div>
         </div>
       </div>
 
@@ -158,28 +168,33 @@
           <span class="bp-region-count">5 Manufacturers</span>
         </div>
         <div class="bp-brands-grid">
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/mercedes-benz-512.png" alt="Mercedes-Benz" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="mercedes benz c-class e-class s-class gle g-class">
+            <span class="bp-brand-tag">OEM &amp; Air Suspension</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/mercedes-benz-512.png" alt="Mercedes-Benz OEM and used auto parts" title="Mercedes-Benz Parts – NORBX" loading="lazy" /></div>
             <strong>Mercedes-Benz</strong>
             <span class="bp-brand-models">C-Class · E-Class · S-Class · GLE · G-Class</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/audi-512.png" alt="Audi" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="audi a4 a6 q5 q7 q8 rs quattro">
+            <span class="bp-brand-tag">Quattro &amp; Turbo</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/audi-512.png" alt="Audi OEM and used auto parts" title="Audi Parts – NORBX" loading="lazy" /></div>
             <strong>Audi</strong>
             <span class="bp-brand-models">A4 · A6 · Q5 · Q7 · Q8 · RS Series</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/porsche-wvl-porsche-6-512.png" alt="Porsche" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="porsche cayenne macan panamera 911 pdk">
+            <span class="bp-brand-tag">PDK &amp; Performance</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/porsche-wvl-porsche-6-512.png" alt="Porsche OEM and used auto parts" title="Porsche Parts – NORBX" loading="lazy" /></div>
             <strong>Porsche</strong>
             <span class="bp-brand-models">Cayenne · Macan · Panamera · 911</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/volkswagen-brandlogos-color-512.png" alt="Volkswagen" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="volkswagen vw golf passat tiguan touareg dsg">
+            <span class="bp-brand-tag">DSG &amp; TSI/TDI</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/volkswagen-brandlogos-color-512.png" alt="Volkswagen OEM and used auto parts" title="Volkswagen Parts – NORBX" loading="lazy" /></div>
             <strong>Volkswagen</strong>
             <span class="bp-brand-models">Golf · Passat · Tiguan · Touareg</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/opel-official-full-2023-512.png" alt="Opel" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="opel astra corsa insignia mokka">
+            <span class="bp-brand-tag">European OE</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/opel-official-full-2023-512.png" alt="Opel OEM and used auto parts" title="Opel Parts – NORBX" loading="lazy" /></div>
             <strong>Opel</strong>
             <span class="bp-brand-models">Astra · Corsa · Insignia · Mokka</span>
           </a>
@@ -193,33 +208,39 @@
           <span class="bp-region-count">6 Manufacturers</span>
         </div>
         <div class="bp-brands-grid">
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/toyota-wvl-toyota-7-512.png" alt="Toyota" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="toyota land cruiser hilux camry corolla prado fortuner">
+            <span class="bp-brand-tag">4x4 &amp; Donor Engines</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/toyota-wvl-toyota-7-512.png" alt="Toyota OEM and used auto parts" title="Toyota Parts – NORBX" loading="lazy" /></div>
             <strong>Toyota</strong>
             <span class="bp-brand-models">Land Cruiser · Hilux · Camry · Corolla · Prado</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/lexus-512.png" alt="Lexus" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="lexus lx gx rx es ls nx 570">
+            <span class="bp-brand-tag">Luxury OEM</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/lexus-512.png" alt="Lexus OEM and used auto parts" title="Lexus Parts – NORBX" loading="lazy" /></div>
             <strong>Lexus</strong>
             <span class="bp-brand-models">LX · GX · RX · ES · LS · NX</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/nissan-current-black-512.png" alt="Nissan" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="nissan patrol navara x-trail altima armada">
+            <span class="bp-brand-tag">V8 &amp; CVT Stock</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/nissan-current-black-512.png" alt="Nissan OEM and used auto parts" title="Nissan Parts – NORBX" loading="lazy" /></div>
             <strong>Nissan</strong>
             <span class="bp-brand-models">Patrol · Navara · X-Trail · Altima</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/mitsubishi-512.png" alt="Mitsubishi" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="mitsubishi pajero l200 outlander triton">
+            <span class="bp-brand-tag">4WD &amp; Diesel</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/mitsubishi-512.png" alt="Mitsubishi OEM and used auto parts" title="Mitsubishi Parts – NORBX" loading="lazy" /></div>
             <strong>Mitsubishi</strong>
             <span class="bp-brand-models">Pajero · L200 · Outlander · Triton</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/mazda-512.png" alt="Mazda" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="mazda cx-5 cx-9 mazda3 mazda6 bt-50 skyactiv">
+            <span class="bp-brand-tag">Skyactiv &amp; Body</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/mazda-512.png" alt="Mazda OEM and used auto parts" title="Mazda Parts – NORBX" loading="lazy" /></div>
             <strong>Mazda</strong>
             <span class="bp-brand-models">CX-5 · CX-9 · Mazda3 · Mazda6 · BT-50</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/suzuki-wvl-suzuki-512.png" alt="Suzuki" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="suzuki jimny vitara swift grand vitara">
+            <span class="bp-brand-tag">Compact &amp; 4x4</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/suzuki-wvl-suzuki-512.png" alt="Suzuki OEM and used auto parts" title="Suzuki Parts – NORBX" loading="lazy" /></div>
             <strong>Suzuki</strong>
             <span class="bp-brand-models">Jimny · Vitara · Swift · Grand Vitara</span>
           </a>
@@ -233,23 +254,27 @@
           <span class="bp-region-count">4 Manufacturers</span>
         </div>
         <div class="bp-brands-grid">
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/ford-512.png" alt="Ford" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="ford f-150 ranger explorer mustang ecoboost">
+            <span class="bp-brand-tag">Truck &amp; EcoBoost</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/ford-512.png" alt="Ford OEM and used auto parts" title="Ford Parts – NORBX" loading="lazy" /></div>
             <strong>Ford</strong>
             <span class="bp-brand-models">F-150 · Ranger · Explorer · Mustang</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/jeep-512.png" alt="Jeep" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="jeep wrangler grand cherokee compass hemi">
+            <span class="bp-brand-tag">Off-Road &amp; Axle</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/jeep-512.png" alt="Jeep OEM and used auto parts" title="Jeep Parts – NORBX" loading="lazy" /></div>
             <strong>Jeep</strong>
             <span class="bp-brand-models">Wrangler · Grand Cherokee · Compass</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/tesla-512.png" alt="Tesla" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="tesla model 3 model y model s model x ev">
+            <span class="bp-brand-tag">EV &amp; Body Panels</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/tesla-512.png" alt="Tesla OEM and used auto parts" title="Tesla Parts – NORBX" loading="lazy" /></div>
             <strong>Tesla</strong>
             <span class="bp-brand-models">Model 3 · Model Y · Model S · Model X</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/cadillac-512.png" alt="Cadillac" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="cadillac escalade cts xt5 ct5">
+            <span class="bp-brand-tag">Full-Size V8</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/cadillac-512.png" alt="Cadillac OEM and used auto parts" title="Cadillac Parts – NORBX" loading="lazy" /></div>
             <strong>Cadillac</strong>
             <span class="bp-brand-models">Escalade · CTS · XT5 · CT5</span>
           </a>
@@ -263,28 +288,33 @@
           <span class="bp-region-count">5 Manufacturers</span>
         </div>
         <div class="bp-brands-grid">
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/land-rover-512.png" alt="Land Rover" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="land rover range rover defender discovery evoque">
+            <span class="bp-brand-tag">Air Suspension &amp; V8</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/land-rover-512.png" alt="Land Rover OEM and used auto parts" title="Land Rover Parts – NORBX" loading="lazy" /></div>
             <strong>Land Rover</strong>
             <span class="bp-brand-models">Range Rover · Defender · Discovery · Evoque</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/mini-512.png" alt="Mini" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="mini cooper countryman clubman">
+            <span class="bp-brand-tag">Compact Turbo</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/mini-512.png" alt="Mini OEM and used auto parts" title="Mini Parts – NORBX" loading="lazy" /></div>
             <strong>Mini</strong>
             <span class="bp-brand-models">Cooper · Countryman · Clubman</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/bentley-512.png" alt="Bentley" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="bentley bentayga continental gt flying spur">
+            <span class="bp-brand-tag">Ultra-Luxury OE</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/bentley-512.png" alt="Bentley OEM and used auto parts" title="Bentley Parts – NORBX" loading="lazy" /></div>
             <strong>Bentley</strong>
             <span class="bp-brand-models">Bentayga · Continental GT · Flying Spur</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/rolls-royce-512.png" alt="Rolls-Royce" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="rolls royce cullinan ghost phantom wraith">
+            <span class="bp-brand-tag">Bespoke OEM</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/rolls-royce-512.png" alt="Rolls-Royce OEM and used auto parts" title="Rolls-Royce Parts – NORBX" loading="lazy" /></div>
             <strong>Rolls-Royce</strong>
             <span class="bp-brand-models">Cullinan · Ghost · Phantom · Wraith</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/aston-martin-512.png" alt="Aston Martin" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="aston martin dbx vantage db11">
+            <span class="bp-brand-tag">GT &amp; Carbon</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/aston-martin-512.png" alt="Aston Martin OEM and used auto parts" title="Aston Martin Parts – NORBX" loading="lazy" /></div>
             <strong>Aston Martin</strong>
             <span class="bp-brand-models">DBX · Vantage · DB11</span>
           </a>
@@ -298,53 +328,63 @@
           <span class="bp-region-count">10 Manufacturers</span>
         </div>
         <div class="bp-brands-grid">
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/hyundai-official-full-512.png" alt="Hyundai" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="hyundai tucson santa fe elantra palisade">
+            <span class="bp-brand-tag">Korean Genuine</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/hyundai-official-full-512.png" alt="Hyundai OEM and used auto parts" title="Hyundai Parts – NORBX" loading="lazy" /></div>
             <strong>Hyundai</strong>
             <span class="bp-brand-models">Tucson · Santa Fe · Elantra · Palisade</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/kia-512.png" alt="Kia" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="kia sportage sorento telluride carnival">
+            <span class="bp-brand-tag">Mobis &amp; OEM</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/kia-512.png" alt="Kia OEM and used auto parts" title="Kia Parts – NORBX" loading="lazy" /></div>
             <strong>Kia</strong>
             <span class="bp-brand-models">Sportage · Sorento · Telluride · Carnival</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/volvo-512.png" alt="Volvo" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="volvo xc90 xc60 xc40 s60 s90">
+            <span class="bp-brand-tag">Nordic Safety</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/volvo-512.png" alt="Volvo OEM and used auto parts" title="Volvo Parts – NORBX" loading="lazy" /></div>
             <strong>Volvo</strong>
             <span class="bp-brand-models">XC90 · XC60 · XC40 · S60 · S90</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/peugeot-512.png" alt="Peugeot" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="peugeot 3008 5008 208 508">
+            <span class="bp-brand-tag">French OE</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/peugeot-512.png" alt="Peugeot OEM and used auto parts" title="Peugeot Parts – NORBX" loading="lazy" /></div>
             <strong>Peugeot</strong>
             <span class="bp-brand-models">3008 · 5008 · 208 · 508</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/renault-current-512.png" alt="Renault" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="renault duster koleos megane clio">
+            <span class="bp-brand-tag">French OE</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/renault-current-512.png" alt="Renault OEM and used auto parts" title="Renault Parts – NORBX" loading="lazy" /></div>
             <strong>Renault</strong>
             <span class="bp-brand-models">Duster · Koleos · Megane · Clio</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/ferrari-wvl-ferrari-emblem-1-512.png" alt="Ferrari" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="ferrari 488 f8 roma portofino">
+            <span class="bp-brand-tag">Exotic OEM</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/ferrari-wvl-ferrari-emblem-1-512.png" alt="Ferrari OEM and used auto parts" title="Ferrari Parts – NORBX" loading="lazy" /></div>
             <strong>Ferrari</strong>
             <span class="bp-brand-models">488 · F8 · Roma · Portofino</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/maserati-official-vector-512.png" alt="Maserati" class="brand-logo-invert" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="maserati levante ghibli quattroporte">
+            <span class="bp-brand-tag">Italian Luxury</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/maserati-official-vector-512.png" alt="Maserati OEM and used auto parts" title="Maserati Parts – NORBX" loading="lazy" class="brand-logo-invert" /></div>
             <strong>Maserati</strong>
             <span class="bp-brand-models">Levante · Ghibli · Quattroporte</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/fiat-512.png" alt="Fiat" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="fiat ducato 500 doblo tipo">
+            <span class="bp-brand-tag">Commercial &amp; City</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/fiat-512.png" alt="Fiat OEM and used auto parts" title="Fiat Parts – NORBX" loading="lazy" /></div>
             <strong>Fiat</strong>
             <span class="bp-brand-models">Ducato · 500 · Doblo · Tipo</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/skoda-512.png" alt="Skoda" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="skoda octavia superb kodiaq karoq">
+            <span class="bp-brand-tag">VAG Platform</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/skoda-512.png" alt="Skoda OEM and used auto parts" title="Skoda Parts – NORBX" loading="lazy" /></div>
             <strong>Skoda</strong>
             <span class="bp-brand-models">Octavia · Superb · Kodiaq · Karoq</span>
           </a>
-          <a href="find-parts.html" class="bp-brand-card">
-            <div class="bp-brand-logo"><img src="assets/company_logos/seat-512.png" alt="SEAT" /></div>
+          <a href="find-parts.html" class="bp-brand-card" data-search="seat leon ibiza ateca tarraco">
+            <span class="bp-brand-tag">VAG Platform</span>
+            <div class="bp-brand-logo"><img src="assets/company_logos/seat-512.png" alt="SEAT OEM and used auto parts" title="SEAT Parts – NORBX" loading="lazy" /></div>
             <strong>SEAT</strong>
             <span class="bp-brand-models">Leon · Ibiza · Ateca · Tarraco</span>
           </a>
@@ -353,118 +393,123 @@
     </div>
   </section>
 
-  <!-- ===================== POPULAR ORDERED PARTS BY BRAND & VEHICLE ===================== -->
-  <section class="bp-orders-section">
+  <!-- ===================== 3. BRAND-TO-GRADE FITMENT MATRIX ===================== -->
+  <section class="bp-matrix-section" style="background: var(--concrete);">
     <div class="container">
       <div class="section-header" style="margin-bottom: 0;">
         <div class="section-header-left">
-          <span class="tag">High-Demand Stock</span>
-          <h2 class="section-title" style="margin-top:14px;">Popular Ordered Parts by Brand &amp; Vehicle.</h2>
+          <span class="tag">Sourcing Matrix</span>
+          <h2 class="section-title" style="margin-top:14px;">Grade Availability by Vehicle Origin.</h2>
         </div>
-        <a href="find-parts.html" class="arrow-link">Request Any Part</a>
+        <a href="find-parts.html" class="arrow-link">Check Your Vehicle</a>
       </div>
 
-      <div class="bp-orders-grid">
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/mosaic/engine.jpg?v=2" alt="Toyota &amp; Lexus Complete Engines" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Toyota &amp; Lexus</span>
-            <h4>Complete Engines &amp; Drivetrains</h4>
-            <p class="bp-order-vehicles">Land Cruiser · Hilux · Prado · LX 570</p>
-            <ul class="bp-order-parts">
-              <li>1GR-FE &amp; 1VD-FTV Complete Engine Assemblies</li>
-              <li>Transfer Cases &amp; Front/Rear Differentials</li>
-              <li>Power Steering Racks &amp; Body Panels</li>
-            </ul>
+      <div class="bp-matrix-grid">
+        <div class="bp-matrix-card">
+          <span class="bp-matrix-kicker">01 · German &amp; European</span>
+          <h3>Mercedes, Audi, Porsche, VW, Volvo</h3>
+          <p>Precision mechanical and electronic modules sourced direct from European OEM channels and low-mileage donor yards.</p>
+          <div class="bp-matrix-rows">
+            <div class="bp-matrix-row"><span>Fastest Grade</span><strong>OEM New &amp; Used OE</strong></div>
+            <div class="bp-matrix-row"><span>Top Requests</span><strong>Air Struts, Turbos, LED Lamps</strong></div>
+            <div class="bp-matrix-row"><span>Match Method</span><strong>17-Digit VIN + Part Code</strong></div>
           </div>
         </div>
 
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/mosaic/suspension.jpg" alt="Mercedes-Benz &amp; Land Rover Suspension" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Mercedes-Benz &amp; Land Rover</span>
-            <h4>Air Suspension &amp; Chassis Systems</h4>
-            <p class="bp-order-vehicles">S-Class · GLE · Range Rover · Defender</p>
-            <ul class="bp-order-parts">
-              <li>AIRMATIC Struts &amp; Compressor Valve Blocks</li>
-              <li>Forged Control Arms &amp; Subframe Assemblies</li>
-              <li>Adaptive LED Headlights &amp; 9G-Tronic Gearboxes</li>
-            </ul>
+        <div class="bp-matrix-card">
+          <span class="bp-matrix-kicker">02 · Japanese &amp; Korean</span>
+          <h3>Toyota, Lexus, Nissan, Hyundai, Kia</h3>
+          <p>High-depth stock for 4x4 drivetrains, commercial pickups, and sedans across JDM, Korean, and GCC specifications.</p>
+          <div class="bp-matrix-rows">
+            <div class="bp-matrix-row"><span>Fastest Grade</span><strong>Used OE, OEM &amp; Aftermarket</strong></div>
+            <div class="bp-matrix-row"><span>Top Requests</span><strong>Long Blocks, Gearboxes, Body</strong></div>
+            <div class="bp-matrix-row"><span>Match Method</span><strong>VIN / JDM Frame Number</strong></div>
           </div>
         </div>
 
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/mosaic/turbo.jpg" alt="Porsche &amp; Audi Turbochargers" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Porsche · Audi · VW</span>
-            <h4>Turbochargers &amp; PDK / DSG Units</h4>
-            <p class="bp-order-vehicles">Cayenne · Macan · Q7 · Golf R</p>
-            <ul class="bp-order-parts">
-              <li>Twin-Scroll &amp; VTG Turbocharger Assemblies</li>
-              <li>PDK / Tiptronic / DSG Mechatronic Units</li>
-              <li>High-Pressure Fuel Pumps &amp; ECUs</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/mosaic/braking.jpg" alt="Performance Braking &amp; ABS" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Ford · Jeep · Cadillac</span>
-            <h4>Braking, ABS &amp; V8 / EcoBoost Parts</h4>
-            <p class="bp-order-vehicles">F-150 · Grand Cherokee · Escalade</p>
-            <ul class="bp-order-parts">
-              <li>Multi-Piston Calipers &amp; Ventilated Rotors</li>
-              <li>ABS Hydraulic Control Modules &amp; Boosters</li>
-              <li>EcoBoost &amp; HEMI Long Blocks &amp; Cooling Fans</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/img2.jpg" alt="Used OE Donor Assemblies" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Nissan &amp; Mitsubishi</span>
-            <h4>Donor OE Gearboxes &amp; 4x4 Stock</h4>
-            <p class="bp-order-vehicles">Patrol · Navara · Pajero · L200</p>
-            <ul class="bp-order-parts">
-              <li>VK56 &amp; 4M41 Complete Engine Packages</li>
-              <li>Automatic &amp; Manual 4WD Transmissions</li>
-              <li>Catalytic Converters, Exhausts &amp; Axles</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="bp-order-card">
-          <div class="bp-order-img">
-            <img src="assets/img3.jpg" alt="Hyundai &amp; Kia OEM Parts" loading="lazy" />
-          </div>
-          <div class="bp-order-body">
-            <span class="bp-order-brand">Hyundai &amp; Kia</span>
-            <h4>OEM Service &amp; Electrical Components</h4>
-            <p class="bp-order-vehicles">Tucson · Santa Fe · Sportage · Sorento</p>
-            <ul class="bp-order-parts">
-              <li>AC Compressors, Condensers &amp; Radiators</li>
-              <li>Alternators, Starters &amp; Wiring Harnesses</li>
-              <li>Timing Kits, Water Pumps &amp; Sensors</li>
-            </ul>
+        <div class="bp-matrix-card">
+          <span class="bp-matrix-kicker">03 · American &amp; British</span>
+          <h3>Ford, Jeep, Cadillac, Land Rover, Bentley</h3>
+          <p>Specialized powertrain, suspension, and exterior assemblies for full-size SUVs, trucks, and British prestige vehicles.</p>
+          <div class="bp-matrix-rows">
+            <div class="bp-matrix-row"><span>Fastest Grade</span><strong>OEM New &amp; Donor OE</strong></div>
+            <div class="bp-matrix-row"><span>Top Requests</span><strong>V8 Engines, Differentials, ABS</strong></div>
+            <div class="bp-matrix-row"><span>Match Method</span><strong>VIN + Trim / Axle Code</strong></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== CTA TO FIND MY PARTS ===================== -->
+  <!-- ===================== 5. VIN & CHASSIS GUIDE BY ORIGIN ===================== -->
+  <section class="bp-vin-section">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 0;">
+        <div class="section-header-left">
+          <span class="tag">Fitment Accuracy</span>
+          <h2 class="section-title" style="margin-top:14px;">Identifying Your Vehicle Spec.</h2>
+        </div>
+        <a href="find-parts.html" class="arrow-link">Submit VIN / Details</a>
+      </div>
+
+      <div class="bp-vin-grid">
+        <div class="bp-vin-card">
+          <span class="bp-vin-code">WBA / WDB / WAU</span>
+          <h4>German &amp; European VIN</h4>
+          <p>Found on the lower windshield or B-pillar sticker. Essential for matching adaptive headlights, ECUs, and transmission mechatronics.</p>
+        </div>
+        <div class="bp-vin-card">
+          <span class="bp-vin-code">JDM FRAME CODE</span>
+          <h4>Japanese Import Chassis</h4>
+          <p>Right-hand-drive JDM imports use a 9–12 character chassis code (e.g. GRS200-0012345) on the firewall plate instead of a 17-digit VIN.</p>
+        </div>
+        <div class="bp-vin-card">
+          <span class="bp-vin-code">1FA / 1C4 / 5YJ</span>
+          <h4>North American 17-Digit</h4>
+          <p>Identifies exact US/Canada trim, emission spec, and axle ratio — preventing mismatches on F-150, Jeep, and Tesla components.</p>
+        </div>
+        <div class="bp-vin-card">
+          <span class="bp-vin-code">GCC / EXPORT SPEC</span>
+          <h4>Middle East Spec Vehicles</h4>
+          <p>GCC-spec Toyota, Nissan, and SUVs often feature heavy-duty cooling radiators, dual AC, and specific fuel/emissions calibrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. BRANDS FAQ ===================== -->
+  <section class="nw-faq-section" style="background: var(--white);">
+    <div class="container">
+      <div class="nw-faq-head">
+        <h2 class="nw-sec-heading" style="margin-bottom:0;">Brand Sourcing<br><span>Frequently Asked Questions</span></h2>
+      </div>
+
+      <div class="nw-faq-grid">
+        <div class="nw-faq-col">
+          <div class="nw-faq-item open" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>What if my car brand or model isn't listed?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">We support 50+ vehicle makes beyond the 30 featured logos above. Simply choose "Other / Not Listed" in the Find my Part form and enter your vehicle make, model, and optional VIN.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Can you source for JDM or right-hand-drive imports?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Yes. Share your JDM chassis/frame number (or registration card) and we match steering racks, headlamps, engines, and electronics specifically for RHD or LHD configurations.</div>
+          </div>
+        </div>
+        <div class="nw-faq-col">
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Do you handle GCC vs US vs European spec differences?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Yes. Bumper brackets, lighting connectors, cooling capacities, and emissions sensors often differ by market — our team verifies your VIN before confirming any quote.</div>
+          </div>
+          <div class="nw-faq-item" onclick="this.classList.toggle('open')">
+            <div class="nw-faq-q"><span>Can workshops order mixed-brand bulk shipments?</span><span class="nw-faq-plus">+</span></div>
+            <div class="nw-faq-a">Yes. Independent garages and fleet operators can consolidate parts across multiple brands into a single crated air or sea shipment.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. CTA TO FIND MY PARTS ===================== -->
   <section class="results-cta">
     <div class="results-cta-inner">
       <div class="results-eyebrow">50+ Makes · Worldwide Dispatch</div>
@@ -549,15 +594,27 @@
 
   <!-- ===================== JAVASCRIPT ===================== -->
   <script>
+    let activeRegion = 'all';
+
     function filterRegion(region, btn) {
+      activeRegion = region;
       document.querySelectorAll('.bp-tab').forEach(t => t.classList.remove('active'));
       if (btn) btn.classList.add('active');
+      filterBrands();
+    }
+
+    function filterBrands() {
+      const q = (document.getElementById('bp-search')?.value || '').trim().toLowerCase();
       document.querySelectorAll('.bp-region-group').forEach(group => {
-        if (region === 'all' || group.dataset.region === region) {
-          group.classList.remove('hidden');
-        } else {
-          group.classList.add('hidden');
-        }
+        const regionMatch = activeRegion === 'all' || group.dataset.region === activeRegion;
+        let visibleInGroup = 0;
+        group.querySelectorAll('.bp-brand-card').forEach(card => {
+          const hay = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase();
+          const show = regionMatch && (!q || hay.includes(q));
+          card.classList.toggle('hidden', !show);
+          if (show) visibleInGroup++;
+        });
+        group.classList.toggle('hidden', visibleInGroup === 0);
       });
     }
 
@@ -573,4 +630,3 @@
 </body>
 
 </html>
-
