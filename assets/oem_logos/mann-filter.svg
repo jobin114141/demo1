@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 28" fill="#525866">
+  <rect x="1" y="5" width="16" height="18" rx="2.5" fill="none" stroke="#525866" stroke-width="2"/>
+  <line x1="5" y1="8.5" x2="5" y2="19.5" stroke="#525866" stroke-width="1.6"/>
+  <line x1="9" y1="8.5" x2="9" y2="19.5" stroke="#525866" stroke-width="1.6"/>
+  <line x1="13" y1="8.5" x2="13" y2="19.5" stroke="#525866" stroke-width="1.6"/>
+  <text x="23" y="19.5" font-family="'Inter', Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="0.7">MANN-FILTER</text>
+</svg>

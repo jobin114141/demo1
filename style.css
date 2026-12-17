@@ -6631,6 +6631,18 @@ nav.nav-scrolled .nav-links a.nav-active {
   color: var(--graphite);
   text-transform: uppercase;
 }
+.bp-oem-logo {
+  height: 24px;
+  width: auto;
+  max-width: 148px;
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: opacity var(--transition);
+}
+.bp-oem-card:hover .bp-oem-logo {
+  opacity: 0.8;
+}
 .bp-oem-origin {
   font-size: 10px;
   font-weight: 800;

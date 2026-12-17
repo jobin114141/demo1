@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 28" fill="#525866">
+  <polygon points="9,3 17,7.5 17,19.5 9,24 1,19.5 1,7.5" fill="none" stroke="#525866" stroke-width="2"/>
+  <circle cx="9" cy="13.5" r="2.5"/>
+  <text x="24" y="19.5" font-family="'Inter', Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.8">NGK / NTK</text>
+</svg>
