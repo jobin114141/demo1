@@ -152,10 +152,19 @@
             <option value="">Select Year</option>
             <script>for (let y = 2025; y >= 1985; y--) document.write(`<option value="${y}">${y}</option>`);</script>
           </select>
+          <input type="text" id="fp-quick-variant" placeholder="Variant / Engine (e.g. 2.5L, V6)"
+            oninput="document.getElementById('fp-variant').value = this.value" aria-label="Quick Variant or Engine" />
           <input type="text" id="fp-quick-part" placeholder="Part name (e.g. Alternator, Engine)"
             oninput="document.getElementById('fp-part').value = this.value" aria-label="Quick Part Name" />
           <input type="text" id="fp-quick-vin" placeholder="VIN (Optional)"
             oninput="document.getElementById('fp-vin').value = this.value" aria-label="Quick VIN Number" />
+          <select id="fp-quick-condition" onchange="syncQuickToMainCondition(this.value)" aria-label="Quick Part Condition">
+            <option value="">Condition: Any</option>
+            <option value="Used">Used</option>
+            <option value="OEM">OEM</option>
+            <option value="Aftermarket">Aftermarket</option>
+            <option value="Any available">Any available</option>
+          </select>
           <a href="#part-enquiry-form" class="fp-bar-btn" onclick="focusMainForm()">Continue &rarr;</a>
         </div>
       </div>
@@ -595,7 +604,11 @@
       'Volkswagen': ['Golf', 'Passat', 'Tiguan', 'Touareg', 'Polo', 'Jetta', 'Beetle', 'T-Roc', 'T-Cross'],
       'Peugeot': ['208', '308', '508', '2008', '3008', '5008', 'Partner', 'Expert'],
       'Renault': ['Clio', 'Megane', 'Kadjar', 'Koleos', 'Duster', 'Captur', 'Logan', 'Sandero'],
-      'Jetour': ['T2', 'Dashing', 'X70', 'X70 Plus', 'X90', 'X90 Plus', 'T1']
+      'Jetour': ['T2', 'Dashing', 'X70', 'X70 Plus', 'X90', 'X90 Plus', 'T1'],
+      'BYD': ['Atto 3', 'Seal', 'Han', 'Tang', 'Song Plus', 'Dolphin', 'Leopard 5'],
+      'Denza': ['D9', 'N7', 'N8', 'Z9 GT'],
+      'GAC': ['GS8', 'Emkoo', 'Empow', 'GN8', 'GS3', 'GS4'],
+      'Geely': ['Monjaro', 'Coolray', 'Tugella', 'Starray', 'Emgrand', 'Okavango']
     };
 
     const OTHER_OPTION = 'Other / Not Listed';
@@ -639,6 +652,13 @@
 
     function syncQuickToMainYear(year) {
       if (year) document.getElementById('fp-year').value = year;
+    }
+
+    function syncQuickToMainCondition(cond) {
+      if (!cond) return;
+      const btn = Array.from(document.querySelectorAll('#wrap-condition .cond-btn'))
+        .find(b => b.textContent.replace(/\s+/g, ' ').trim().toLowerCase() === cond.toLowerCase());
+      if (btn) selectPartCondition(btn, cond);
     }
 
     function focusMainForm() {

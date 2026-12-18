@@ -1335,6 +1335,9 @@ nav.nav-scrolled .site-logo-img {
   gap: 10px;
   align-items: center;
 }
+.hf-field-full {
+  grid-column: 1 / -1;
+}
 .hf-field select,
 .hf-field input {
   width: 100%;
@@ -5461,7 +5464,7 @@ nav.nav-scrolled .nav-links a.nav-active {
 .fp-bar-note { font-size: 11.5px; color: rgba(255, 255, 255, 0.5); }
 .fp-bar-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 0.8fr 1.3fr auto;
+  grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   align-items: center;
 }
@@ -6663,6 +6666,83 @@ nav.nav-scrolled .nav-links a.nav-active {
 }
 @media (max-width: 560px) {
   .bp-oem-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   LEGAL & POLICY DOCUMENTS (terms.html & policies.html)
+============================================================ */
+.legal-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--steel);
+  margin-bottom: 24px;
+}
+.legal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+.legal-panel {
+  display: none;
+}
+.legal-panel.active {
+  display: block;
+}
+.legal-doc {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: var(--steel);
+  font-size: 14.5px;
+  line-height: 1.78;
+}
+.legal-section h3 {
+  color: var(--graphite);
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.legal-section h4 {
+  color: var(--graphite);
+  font-size: 15px;
+  font-weight: 700;
+  margin: 14px 0 6px;
+}
+.legal-section p + p,
+.legal-section p + ul,
+.legal-section p + ol,
+.legal-section ul + p,
+.legal-section ol + p {
+  margin-top: 10px;
+}
+.legal-section ul,
+.legal-section ol {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.legal-section ul {
+  list-style: disc;
+}
+.legal-section ol {
+  list-style: decimal;
+}
+.legal-contact-box {
+  background: var(--concrete);
+  border: 1px solid var(--silver);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-top: 12px;
+}
+.legal-contact-box strong {
+  color: var(--graphite);
 }
 
 

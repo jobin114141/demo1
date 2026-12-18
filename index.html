@@ -293,6 +293,10 @@
                 <option>Peugeot</option>
                 <option>Renault</option>
                 <option>Jetour</option>
+                <option>BYD</option>
+                <option>Denza</option>
+                <option>GAC</option>
+                <option>Geely</option>
                 <option>Other / Not Listed</option>
               </select>
             </div>
@@ -308,12 +312,25 @@
               </select>
             </div>
             <div class="hf-field">
-              <input type="text" id="h-part" placeholder="Required Part (e.g. Alternator, Engine)"
-                aria-label="Required Part" />
+              <input type="text" id="h-variant" placeholder="Variant / Engine (e.g. 2.5L, V6 AWD)"
+                aria-label="Variant or Engine" />
             </div>
             <div class="hf-field hf-field-full">
-              <input type="text" id="h-vin" placeholder="VIN / Chassis Number (Optional — for exact OEM fitment)"
+              <input type="text" id="h-part" placeholder="Required Part * (e.g. Alternator, Engine)"
+                aria-label="Required Part" />
+            </div>
+            <div class="hf-field">
+              <input type="text" id="h-vin" placeholder="VIN / Chassis (Optional)"
                 aria-label="VIN Number" />
+            </div>
+            <div class="hf-field">
+              <select id="h-condition" aria-label="Part Condition">
+                <option value="">Condition: Any</option>
+                <option value="Used">Used</option>
+                <option value="OEM">OEM</option>
+                <option value="Aftermarket">Aftermarket</option>
+                <option value="Any available">Any available</option>
+              </select>
             </div>
             <button type="button" class="hf-submit" onclick="heroEnquiry()">
               <svg viewBox="0 0 24 24" fill="currentColor">
@@ -1162,6 +1179,10 @@
                   <option>Peugeot</option>
                   <option>Renault</option>
                   <option>Jetour</option>
+                  <option>BYD</option>
+                  <option>Denza</option>
+                  <option>GAC</option>
+                  <option>Geely</option>
                   <option>Other / Not Listed</option>
                 </select>
               </div>
@@ -1564,6 +1585,10 @@
       'Peugeot': ['208', '308', '508', '2008', '3008', '5008', 'Partner', 'Expert'],
       'Renault': ['Clio', 'Megane', 'Kadjar', 'Koleos', 'Duster', 'Captur', 'Logan', 'Sandero'],
       'Jetour': ['T2', 'Dashing', 'X70', 'X70 Plus', 'X90', 'X90 Plus', 'T1'],
+      'BYD': ['Atto 3', 'Seal', 'Han', 'Tang', 'Song Plus', 'Dolphin', 'Leopard 5'],
+      'Denza': ['D9', 'N7', 'N8', 'Z9 GT'],
+      'GAC': ['GS8', 'Emkoo', 'Empow', 'GN8', 'GS3', 'GS4'],
+      'Geely': ['Monjaro', 'Coolray', 'Tugella', 'Starray', 'Emgrand', 'Okavango'],
       'Other / Not Listed': ['Other / Manual Entry']
     };
 
@@ -1611,20 +1636,27 @@
       const make = document.getElementById('h-make').value;
       const model = document.getElementById('h-model').value;
       const year = document.getElementById('h-year').value;
+      const variant = document.getElementById('h-variant').value.trim();
       const part = document.getElementById('h-part').value.trim();
       const vin = document.getElementById('h-vin').value.trim();
+      const condition = document.getElementById('h-condition').value || 'Any available';
       if (make && !part) {
         document.getElementById('f-make').value = make;
         updateModels();
         if (model) document.getElementById('f-model').value = model;
         if (year) document.getElementById('f-year').value = year;
+        if (variant) document.getElementById('f-variant').value = variant;
         if (vin) document.getElementById('f-vin').value = vin;
+        if (condition) {
+          const btn = document.querySelector(`.cond-btn[onclick*="'${condition}'"]`);
+          if (btn) selectCondition(btn, condition);
+        }
         document.getElementById('finder').scrollIntoView({ behavior: 'smooth' });
         setTimeout(() => document.getElementById('f-part').focus(), 450);
         return;
       }
       if (!make && !part) { alert('Please select a vehicle brand or enter a part name.'); return; }
-      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────${make ? '\nVehicle Make: ' + make : ''}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}\nRequired Part: ${part}${vin ? '\nVIN: ' + vin : ''}\n─────────────────────────\nPlease share availability and quotation.`;
+      const msg = `NEW PART ENQUIRY – NORBX\n─────────────────────────${make ? '\nVehicle Make: ' + make : ''}${model ? '\nModel: ' + model : ''}${year ? '\nYear: ' + year : ''}${variant ? '\nVariant: ' + variant : ''}\nRequired Part: ${part}\nCondition Preference: ${condition}${vin ? '\nVIN: ' + vin : ''}\n─────────────────────────\nPlease share availability and quotation.`;
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
@@ -1676,7 +1708,12 @@
       { name: 'Fiat', logo: 'assets/company_logos/fiat-512.png' },
       { name: 'Skoda', logo: 'assets/company_logos/skoda-512.png' },
       { name: 'SEAT', logo: 'assets/company_logos/seat-512.png' },
-      { name: 'Jetour', logo: 'assets/company_logos/jetour-512.png' }
+      // Chinese Brands
+      { name: 'Jetour', logo: 'assets/company_logos/jetour-512.png' },
+      { name: 'BYD', logo: 'assets/company_logos/byd-512.png' },
+      { name: 'Denza', logo: 'assets/company_logos/denza-512.png' },
+      { name: 'GAC', logo: 'assets/company_logos/gac-512.png' },
+      { name: 'Geely', logo: 'assets/company_logos/geely-512.png' }
     ];
     function buildBrands() {
       const grid = document.getElementById('brands-grid');

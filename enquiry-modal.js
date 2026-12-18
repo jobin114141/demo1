@@ -19,7 +19,12 @@
     'Suzuki': ['Jimny', 'Vitara', 'Swift', 'Grand Vitara'],
     'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass'],
     'Chevrolet': ['Suburban', 'Tahoe', 'Silverado', 'Traverse', 'Equinox'],
-    'Volvo': ['XC90', 'XC60', 'XC40', 'S60', 'S90']
+    'Volvo': ['XC90', 'XC60', 'XC40', 'S60', 'S90'],
+    'Jetour': ['T2', 'Dashing', 'X70', 'X70 Plus', 'X90', 'X90 Plus', 'T1'],
+    'BYD': ['Atto 3', 'Seal', 'Han', 'Tang', 'Song Plus', 'Dolphin', 'Leopard 5'],
+    'Denza': ['D9', 'N7', 'N8', 'Z9 GT'],
+    'GAC': ['GS8', 'Emkoo', 'Empow', 'GN8', 'GS3', 'GS4'],
+    'Geely': ['Monjaro', 'Coolray', 'Tugella', 'Starray', 'Emgrand', 'Okavango']
   };
 
   let selectedCondition = 'Any available';
