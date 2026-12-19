@@ -598,7 +598,7 @@ nav.nav-scrolled .site-logo-img {
     @media (max-width: 960px) { .brands-grid { grid-template-columns: repeat(4, 1fr); } }
     @media (max-width: 600px) { .brands-grid { grid-template-columns: repeat(3, 1fr); } }
     .brand-logo-img-wrap {
-      width: 56px; height: 48px;
+      width: 112px; max-width: 100%; height: 48px;
       display: flex; align-items: center; justify-content: center;
     }
     .brand-logo-img-wrap img {
@@ -5837,7 +5837,8 @@ nav.nav-scrolled .nav-links a.nav-active {
   box-shadow: 0 12px 28px rgba(0,0,0,0.06);
 }
 .bp-brand-logo {
-  width: 68px;
+  width: 136px;
+  max-width: 100%;
   height: 52px;
   display: flex;
   align-items: center;

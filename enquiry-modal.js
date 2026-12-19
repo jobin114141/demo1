@@ -19,6 +19,8 @@
     'Suzuki': ['Jimny', 'Vitara', 'Swift', 'Grand Vitara'],
     'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass'],
     'Chevrolet': ['Suburban', 'Tahoe', 'Silverado', 'Traverse', 'Equinox'],
+    'Dodge': ['Durango', 'Charger', 'Challenger', 'Journey', 'Hornet'],
+    'RAM': ['1500', '2500', '3500', 'ProMaster', 'TRX'],
     'Volvo': ['XC90', 'XC60', 'XC40', 'S60', 'S90'],
     'Jetour': ['T2', 'Dashing', 'X70', 'X70 Plus', 'X90', 'X90 Plus', 'T1'],
     'BYD': ['Atto 3', 'Seal', 'Han', 'Tang', 'Song Plus', 'Dolphin', 'Leopard 5'],
